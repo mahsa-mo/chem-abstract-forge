@@ -49,3 +49,17 @@ export function parseSmiles(input: string): Molecule {
   if (mol.getAllAtoms() === 0) throw new SmilesSyntaxError("SMILES contains no atoms");
   return mol;
 }
+
+/**
+ * Indices of "*" atoms. openchemlib reports them as carbon (atomic number 6);
+ * the only public trace is the "A" (any atom) symbol in its molfile output.
+ */
+export function wildcardAtoms(mol: Molecule): Set<number> {
+  const found = new Set<number>();
+  if (!mol.isFragment()) return found;
+  const lines = mol.toMolfile().split("\n");
+  for (let i = 0; i < mol.getAllAtoms(); i++) {
+    if (lines[4 + i]?.slice(31, 34).trim() === "A") found.add(i);
+  }
+  return found;
+}

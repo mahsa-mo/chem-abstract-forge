@@ -6,7 +6,7 @@
  * checked explicitly here.
  */
 import { Molecule } from "openchemlib";
-import { parseSmiles, SmilesSyntaxError } from "./parse";
+import { parseSmiles, SmilesSyntaxError, wildcardAtoms } from "./parse";
 
 export interface ValenceIssue {
   atomIndex: number;
@@ -47,7 +47,7 @@ export interface MoleculeAnalysis {
 /** Elements where an over-valent atom is a definite error (organic-subset elements). */
 const STRICT_ELEMENTS = new Set([5, 6, 7, 8, 9]); // B C N O F
 
-function checkValence(smiles: string, mol: Molecule): ValenceIssue[] {
+function checkValence(smiles: string, mol: Molecule, wildcards: Set<number>): ValenceIssue[] {
   // openchemlib lets an explicitly bracketed atom override its own maximum valence.
   // Re-parse and clear those overrides so we compare against the element's natural limit.
   const natural = Molecule.fromSmiles(smiles);
@@ -59,7 +59,7 @@ function checkValence(smiles: string, mol: Molecule): ValenceIssue[] {
   }
   for (let i = 0; i < mol.getAllAtoms(); i++) {
     const z = mol.getAtomicNo(i);
-    if (z <= 1) continue;
+    if (z <= 1 || wildcards.has(i)) continue;
     const occupied = mol.getOccupiedValence(i) + mol.getImplicitHydrogens(i);
     const allowed = natural.getMaxValence(i);
     if (occupied <= allowed) continue;
@@ -99,20 +99,20 @@ export function analyzeSmiles(rawSmiles: string): MoleculeAnalysis {
   const errors: string[] = [];
   const warnings: string[] = [];
 
-  const valenceIssues = checkValence(input, mol);
+  const wildcards = wildcardAtoms(mol);
+  const valenceIssues = checkValence(input, mol, wildcards);
   for (const v of valenceIssues) {
     const text = `${v.symbol} (atom ${v.atomIndex + 1}) has valence ${v.occupied}, more than the allowed ${v.allowed}`;
     (v.severity === "error" ? errors : warnings).push(text);
   }
 
-  let hasWildcard = false;
+  const hasWildcard = wildcards.size > 0;
   let aromaticAtomCount = 0;
   let heavy = 0;
   let netCharge = 0;
   for (let i = 0; i < mol.getAllAtoms(); i++) {
     const z = mol.getAtomicNo(i);
-    if (z === 0) hasWildcard = true;
-    if (z > 1) heavy++;
+    if (z > 1 && !wildcards.has(i)) heavy++;
     if (mol.isAromaticAtom(i)) aromaticAtomCount++;
     netCharge += mol.getAtomCharge(i);
   }

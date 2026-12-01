@@ -6,7 +6,7 @@
  * Coordinates come from openchemlib's coordinate inventor (deterministic: fixed seed).
  */
 import { Molecule } from "openchemlib";
-import { parseSmiles } from "./parse";
+import { parseSmiles, wildcardAtoms } from "./parse";
 
 export type LayoutBondType = "single" | "double" | "triple" | "wedge" | "dash" | "wavy";
 
@@ -64,8 +64,12 @@ export function smilesToLayout(
   idPrefix = "",
 ): MoleculeLayout | null {
   let mol: Molecule;
+  let wildcards: Set<number>;
   try {
     mol = parseSmiles(smiles);
+    wildcards = wildcardAtoms(mol);
+    // With a "*" openchemlib treats the molecule as a query and drops all implicit H.
+    mol.setFragment(false);
     mol.inventCoordinates();
     mol.setStereoBondsFromParity();
   } catch {
@@ -91,12 +95,13 @@ export function smilesToLayout(
 
   const atoms: LayoutAtom[] = [];
   for (let i = 0; i < n; i++) {
-    const element = mol.getAtomLabel(i);
+    const wildcard = wildcards.has(i);
+    const element = wildcard ? "*" : mol.getAtomLabel(i);
     const charge = mol.getAtomCharge(i);
     atoms.push({
       id: `${idPrefix}a${i}`,
       element,
-      label: labelFor(element, mol.getImplicitHydrogens(i), charge),
+      label: labelFor(element, wildcard ? 0 : mol.getImplicitHydrogens(i), charge),
       x: Math.round((centerX + (mol.getAtomX(i) - midX) * scale) * 100) / 100,
       y: Math.round((centerY + (mol.getAtomY(i) - midY) * scale) * 100) / 100,
       ...(charge !== 0 ? { charge } : {}),

@@ -6,7 +6,7 @@
  * follows openchemlib's own proportion to the bond length (it is not forced to 10 pt).
  */
 import type { Molecule } from "openchemlib";
-import { parseSmiles } from "./parse";
+import { parseSmiles, wildcardAtoms } from "./parse";
 
 export type RenderPreset = "default" | "acs-1996";
 
@@ -31,6 +31,9 @@ export function renderMoleculeSvg(smiles: string, options: RenderOptions = {}): 
   let mol: Molecule;
   try {
     mol = parseSmiles(smiles);
+    const wildcards = wildcardAtoms(mol);
+    mol.setFragment(false);
+    for (const i of wildcards) mol.setAtomCustomLabel(i, "]*");
     mol.inventCoordinates();
     mol.setStereoBondsFromParity();
   } catch {

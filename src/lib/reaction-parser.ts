@@ -8,13 +8,12 @@ import { lookupPubChemUniversal, type PubChemCompound } from "./pubchem-service"
 import { validateSmiles, type SmilesValidationResult } from "./smiles-validator";
 import { findFormulasInText, parseFormula } from "./chem-core/formula";
 import { checkBalance } from "./chem-core/balance";
-import {
-  extractChemicalReactionWithAI,
-  type ExtractedReactionCascade,
-  type ExtractedBiologicalContext,
-  type ExtractedDiffusingGas,
-  type ExtractedTargetMatrix,
-  type ExtractedProcessDynamics,
+import type {
+  ExtractedReactionCascade,
+  ExtractedBiologicalContext,
+  ExtractedDiffusingGas,
+  ExtractedTargetMatrix,
+  ExtractedProcessDynamics,
 } from "./ai-chemical-extractor";
 
 export interface ChemicalSpecies {
@@ -1389,10 +1388,13 @@ export async function parseAndAuditReaction(text: string): Promise<ParsedReactio
   let domain = "general-chemistry";
   let aiCascade: ExtractedReactionCascade | null = null;
 
-  try {
-    aiCascade = await extractChemicalReactionWithAI(cleanText);
-  } catch (aiErr) {
-    console.warn("[reaction-parser] AI extractor skipped, using heuristic fallback:", aiErr);
+  if (typeof window === "undefined") {
+    try {
+      const { extractChemicalReactionWithAI } = await import("./ai-chemical-extractor");
+      aiCascade = await extractChemicalReactionWithAI(cleanText);
+    } catch (aiErr) {
+      console.warn("[reaction-parser] AI extractor skipped, using heuristic fallback:", aiErr);
+    }
   }
 
   if (

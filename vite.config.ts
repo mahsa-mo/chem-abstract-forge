@@ -8,12 +8,38 @@ import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
+  nitro: {
+    preset: "node-server",
+    rolldownConfig: {
+      checks: {
+        moduleLevelDirective: false,
+      },
+      onwarn(warning, warn) {
+        if (
+          warning.code === "MODULE_LEVEL_DIRECTIVE" ||
+          warning.code === "EVAL" ||
+          warning.code === "CIRCULAR_DEPENDENCY" ||
+          warning.code === "THIS_IS_UNDEFINED" ||
+          warning.code === "EMPTY_BUNDLE" ||
+          (typeof warning.message === "string" && warning.message.includes('"use client"'))
+        ) {
+          return;
+        }
+        warn(warning);
+      },
+    },
+  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
   },
   vite: {
+    server: {
+      host: "0.0.0.0",
+      port: 3000,
+      allowedHosts: true,
+    },
     optimizeDeps: {
       include: [
         "@tanstack/react-query",
@@ -62,6 +88,9 @@ export default defineConfig({
     ],
     build: {
       rolldownOptions: {
+        checks: {
+          moduleLevelDirective: false,
+        },
         onwarn(warning, warn) {
           if (
             warning.code === "MODULE_LEVEL_DIRECTIVE" ||

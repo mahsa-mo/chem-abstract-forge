@@ -1,0 +1,3 @@
+export * from "./polymer-core";
+export * from "./polymer-calc";
+export { POLYMERS, EXPECTED_REPEAT_FORMULA } from "./polymer-data";

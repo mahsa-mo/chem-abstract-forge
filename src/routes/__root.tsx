@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
@@ -11,7 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { I18nProvider } from "../lib/i18n";
+import { I18nProvider, defaultLocale, getLocaleDir, isValidLocale } from "../lib/i18n";
 import { AuthProvider } from "../lib/auth";
 
 function NotFoundComponent() {
@@ -104,28 +105,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "ChemStudio" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@ChemStudio" },
-      {
-        name: "twitter:title",
-        content: "ChemStudio — Scientific Vector Workbench for Chemistry",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Publication-grade vector graphics workbench for chemistry papers, reaction schemes, 3D structures, and journal submission dossiers.",
-      },
-      {
-        property: "og:image",
-        content:
-          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/638bc0673691f4d258f44a79f0ac5a05/id-preview-21fc1c48--9f752915-31bf-4578-82ba-a8f7cc6fda39.lovable.app-1786799882984.png",
-      },
-      {
-        name: "twitter:image",
-        content:
-          "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/638bc0673691f4d258f44a79f0ac5a05/id-preview-21fc1c48--9f752915-31bf-4578-82ba-a8f7cc6fda39.lovable.app-1786799882984.png",
-      },
     ],
     links: [
-      { rel: "canonical", href: "https://chemstudio.app/" },
       { rel: "manifest", href: "/manifest.json" },
       {
         rel: "stylesheet",
@@ -139,66 +120,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "WebApplication",
-          name: "ChemStudio",
-          url: "https://chemstudio.app/",
-          applicationCategory: "EducationalApplication",
-          operatingSystem: "All",
-          description:
-            "Publication-grade scientific vector graphics workbench for chemistry papers, reaction schemes, SMILES 2D drawing, 3D molecule viewing, and ACS/Elsevier submission dossiers.",
-          offers: {
-            "@type": "AggregateOffer",
-            priceCurrency: "USD",
-            lowPrice: "0",
-            highPrice: "49",
-            offerCount: "3",
-          },
-          creator: {
-            "@type": "Organization",
-            name: "ChemStudio Labs",
-            url: "https://chemstudio.app/",
-          },
-        }),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: [
-            {
-              "@type": "Question",
-              name: "Are ChemStudio vector graphics compliant with ACS and Elsevier journal policies?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Yes. ChemStudio exports 100% deterministic SVG and EPS vector artwork compliant with American Chemical Society (ACS), Elsevier, Cell Press, Springer Nature, and Wiley publishing rules.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "Can I convert SMILES and chemical names into 2D structures?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "Yes. ChemStudio features an integrated 2D ChemDraw-style structure editor that parses SMILES codes, IUPAC nomenclature, and chemical formulas in real time.",
-              },
-            },
-            {
-              "@type": "Question",
-              name: "How does the Stoichiometry & Reaction Lab work?",
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: "The Stoichiometry Lab calculates molar masses, balances chemical equations, computes reaction yield, and evaluates atom economy for organic and inorganic reactions.",
-              },
-            },
-          ],
-        }),
-      },
-    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
@@ -206,9 +127,17 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   errorComponent: ErrorComponent,
 });
 
+function useSsrLocale() {
+  const searchLang = useRouterState({
+    select: (s) => (s.location.search as Record<string, unknown> | undefined)?.["lang"],
+  });
+  return isValidLocale(searchLang) ? searchLang : defaultLocale;
+}
+
 function RootShell({ children }: { children: ReactNode }) {
+  const ssrLocale = useSsrLocale();
   return (
-    <html lang="en">
+    <html lang={ssrLocale} dir={getLocaleDir(ssrLocale)} suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>
@@ -222,11 +151,12 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const ssrLocale = useSsrLocale();
 
   return (
     <QueryClientProvider client={queryClient}>
       <AuthProvider>
-        <I18nProvider>
+        <I18nProvider initialLocale={ssrLocale}>
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
           <Outlet />
         </I18nProvider>

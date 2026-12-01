@@ -5,28 +5,23 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { AppHeader } from "@/components/AppHeader";
 import { useI18n } from "@/lib/i18n";
+import { buildRouteSeo } from "@/lib/seo";
 import { useAuth } from "@/lib/auth";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/pricing")({
-  head: () => ({
-    meta: [
-      { title: "تعرفه‌ها و اشتراک کاربران — ChemStudio" },
-      {
-        name: "description",
-        content:
-          "طرح‌های اشتراک ماهانه و سالانه ChemStudio برای ساخت چکیده تصویری مقالات شیمی و تولید نمودارهای علمی high-resolution.",
-      },
-      { property: "og:title", content: "طرح‌های اشتراک ChemStudio" },
-      {
-        property: "og:description",
-        content: "پلن‌های اختصاصی پژوهشگران، دانشگاه‌ها و آزمایشگاه‌های تحقیقاتی شیمی.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  head: () =>
+    buildRouteSeo({
+      title: "Pricing & Lab Subscriptions — ChemStudio",
+      description:
+        "Compare ChemStudio Free, Pro Researcher, and University Team plans for 300 DPI ACS and Elsevier graphical abstracts and vector chemistry tools.",
+      path: "/pricing",
+      ogTitle: "ChemStudio Pricing — Scientific Publishing & Lab Plans",
+      ogDescription:
+        "Flexible plans for researchers, students, and chemistry departments generating 300 DPI graphical abstracts.",
+      includeHreflang: true,
+    }),
   component: PricingPage,
 });
 

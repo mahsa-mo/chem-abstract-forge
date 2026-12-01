@@ -8,31 +8,28 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { AppHeader } from "@/components/AppHeader";
 import { useI18n } from "@/lib/i18n";
+import { buildRouteSeo } from "@/lib/seo";
 import { useAuth } from "@/lib/auth";
 
 type Search = { mode?: "signin" | "signup" };
 
 export const Route = createFileRoute("/auth")({
-  validateSearch: (search: Record<string, unknown>): Search => ({
-    mode: search["mode"] === "signup" ? "signup" : "signin",
-  }),
-  head: () => ({
-    meta: [
-      { title: "Log in or sign up — ChemStudio" },
-      {
-        name: "description",
-        content:
-          "Create a free ChemStudio account to save your reaction schemes, graphical abstracts, and 3D structures.",
-      },
-      { property: "og:title", content: "Log in or sign up — ChemStudio" },
-      {
-        property: "og:description",
-        content: "Save your graphical abstracts and unlock more free generations each day.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
-  }),
+  validateSearch: (search: Record<string, unknown>): Search => {
+    if (search["mode"] === "signup") return { mode: "signup" };
+    if (search["mode"] === "signin") return { mode: "signin" };
+    return {};
+  },
+  head: () =>
+    buildRouteSeo({
+      title: "Sign In or Create Account — ChemStudio",
+      description:
+        "Sign in or create a free ChemStudio account to save graphical abstracts, reaction schemes, and 3D molecular structures.",
+      path: "/auth",
+      ogTitle: "Sign In or Sign Up — ChemStudio",
+      ogDescription:
+        "Save your graphical abstracts, reaction schemes, and 3D molecular structures in ChemStudio.",
+      includeHreflang: true,
+    }),
   component: AuthPage,
 });
 

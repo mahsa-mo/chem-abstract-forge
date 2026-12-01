@@ -486,15 +486,40 @@ type Ctx = {
 const I18nContext = createContext<Ctx | null>(null);
 const STORAGE_KEY = "chemabstract.locale";
 
-export function I18nProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocaleState] = useState<Locale>(defaultLocale);
+export function isValidLocale(value: unknown): value is Locale {
+  return typeof value === "string" && value in dictionaries;
+}
+
+export function getLocaleDir(locale: Locale): "ltr" | "rtl" {
+  return locales.find((l) => l.code === locale)?.dir ?? "ltr";
+}
+
+export function I18nProvider({
+  children,
+  initialLocale,
+}: {
+  children: ReactNode;
+  initialLocale?: Locale;
+}) {
+  const [locale, setLocaleState] = useState<Locale>(initialLocale ?? defaultLocale);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem(STORAGE_KEY) as Locale | null;
-    if (saved && saved in dictionaries) setLocaleState(saved);
+    const paramLang = new URLSearchParams(window.location.search).get("lang");
+    if (isValidLocale(paramLang)) {
+      setLocaleState(paramLang);
+      return;
+    }
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    if (isValidLocale(saved)) setLocaleState(saved);
   }, []);
 
-  const dir = locales.find((l) => l.code === locale)?.dir ?? "ltr";
+  useEffect(() => {
+    if (initialLocale && initialLocale !== defaultLocale) {
+      setLocaleState(initialLocale);
+    }
+  }, [initialLocale]);
+
+  const dir = getLocaleDir(locale);
   const isRtl = dir === "rtl" || locale === "fa" || locale === "ar";
 
   useEffect(() => {

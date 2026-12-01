@@ -48,6 +48,7 @@ import { MechanismOverlayModal } from "@/components/MechanismOverlayModal";
 import { JournalPreFlightModal } from "@/components/JournalPreFlightModal";
 import { JOURNAL_STANDARDS, type JournalId, type ColorSchemeId } from "@/lib/journal-standards";
 import { useI18n } from "@/lib/i18n";
+import { buildHomeJsonLd, buildRouteSeo } from "@/lib/seo";
 import { streamAbstract } from "@/lib/streamImage";
 import { useAuth } from "@/lib/auth";
 import { useUsage } from "@/lib/use-usage";
@@ -110,25 +111,17 @@ const CPK_ELEMENTS = [
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [
-      { title: "ChemStudio — Scientific Vector Workbench & Reaction Studio" },
-      {
-        name: "description",
-        content:
-          "Publication-grade vector graphics workbench for chemistry papers, reaction schemes, 3D structures, and journal submission dossiers.",
-      },
-      {
-        property: "og:title",
-        content: "ChemStudio — Scientific Vector Workbench for Chemistry",
-      },
-      {
-        property: "og:description",
-        content:
-          "Generate a publication-style graphical abstract from your chemistry paper text or reaction description. English & Persian.",
-      },
-      { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary_large_image" },
-    ],
+    ...buildRouteSeo({
+      title: "ChemStudio — Scientific Vector Workbench & Reaction Studio",
+      description:
+        "Publication-grade vector graphics workbench for chemistry papers, reaction schemes, 3D structures, and journal submission dossiers.",
+      path: "/",
+      ogTitle: "ChemStudio — Scientific Vector Workbench for Chemistry",
+      ogDescription:
+        "Generate publication-grade 300 DPI graphical abstracts, 2D SMILES schemes, and 3D structures for ACS and Elsevier journals.",
+      includeHreflang: true,
+    }),
+    scripts: buildHomeJsonLd(),
   }),
   component: Index,
 });

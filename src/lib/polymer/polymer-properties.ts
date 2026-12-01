@@ -3,6 +3,9 @@
  * unit and under which conditions. No value may be added from memory.
  */
 import { POLYMERS } from "./polymer-data";
+import { MEASUREMENTS, REFERENCES } from "./polymer-measurements";
+
+export { MEASUREMENTS, REFERENCES };
 
 export type PropertyKey = "glass-transition" | "melting-point" | "density";
 
@@ -41,9 +44,6 @@ export interface Measurement {
   /** Page, table or record number inside the source. */
   locator: string;
 }
-
-export const REFERENCES: Reference[] = [];
-export const MEASUREMENTS: Measurement[] = [];
 
 const blank = (s: string | undefined) => !s || s.trim() === "";
 

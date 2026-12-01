@@ -22,6 +22,7 @@ import {
   Award,
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
+import { buildRouteSeo } from "@/lib/seo";
 import { useAuth } from "@/lib/auth";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
@@ -31,12 +32,13 @@ import { AppHeader } from "@/components/AppHeader";
 import { toast } from "sonner";
 
 export const Route = createFileRoute("/admin")({
-  head: () => ({
-    meta: [
-      { name: "robots", content: "noindex, nofollow" },
-      { title: "ChemStudio Owner Control Panel" },
-    ],
-  }),
+  head: () =>
+    buildRouteSeo({
+      title: "ChemStudio Owner Control Panel",
+      description: "Restricted owner control panel for ChemStudio.",
+      path: "/admin",
+      noindex: true,
+    }),
   component: AdminPage,
 });
 

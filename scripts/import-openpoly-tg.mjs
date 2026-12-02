@@ -53,6 +53,7 @@ const records = [...groups.values()].map((g) => ({
   psmiles: g.psmiles,
   names: [...g.names].sort(),
   tgK: { low: Math.round(Math.min(...g.values) * 10) / 10, high: Math.round(Math.max(...g.values) * 10) / 10, median: Math.round(median(g.values) * 10) / 10 },
+  values: g.values.map((v) => Math.round(v * 10) / 10).sort((x, y) => x - y),
   n: g.values.length,
 }));
 records.sort((a, b) => a.psmiles.localeCompare(b.psmiles));

@@ -1,0 +1,3781 @@
+{
+ "source": "OpenPoly (WangGroupFDU), Tg column only",
+ "records": [
+  {
+   "psmiles": "[*][Si](C)(O[*])C",
+   "names": [
+    "PDMS",
+    "Poly(dimethylsiloxane)",
+    "Polydimethylsiloxane (PDMS)",
+    "poly(dimethylsiloxane)",
+    "polydimethylsiloxane"
+   ],
+   "tgK": {
+    "low": 146,
+    "high": 152.2,
+    "median": 151.6
+   },
+   "n": 5
+  },
+  {
+   "psmiles": "[*]/C=C/C1=CC=C([*])C=C1",
+   "names": [
+    "PPV"
+   ],
+   "tgK": {
+    "low": 390.2,
+    "high": 390.2,
+    "median": 390.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C([c@@]4ccccc4)C[C@@H]([c@@]3ccccc3)CC(C[C@@H]([c@@]2ccccc2)C[*])[c@@]1ccccc1",
+   "names": [
+    "syndiotactic polystyrene"
+   ],
+   "tgK": {
+    "low": 372.9,
+    "high": 372.9,
+    "median": 372.9
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C([H])(O[*])[H]",
+   "names": [
+    "POM",
+    "polyoxymethylene"
+   ],
+   "tgK": {
+    "low": 219.3,
+    "high": 223.2,
+    "median": 221.2
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C(C)C(O[*])=O",
+   "names": [
+    "Poly(lactic acid)",
+    "polylactide"
+   ],
+   "tgK": {
+    "low": 330.9,
+    "high": 331.9,
+    "median": 331.4
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C(C[*])C1=CC=CC=C1",
+   "names": [
+    "EPS",
+    "PS",
+    "PSt",
+    "Polystyrene",
+    "polyethylene",
+    "polystyrene",
+    "polystyrene (PS)",
+    "sPS"
+   ],
+   "tgK": {
+    "low": 237.4,
+    "high": 372.4,
+    "median": 371.1
+   },
+   "n": 9
+  },
+  {
+   "psmiles": "[*]C(C[*])C1=CC=NC=C1",
+   "names": [
+    "P4VP",
+    "poly(4-vinylpyridine)"
+   ],
+   "tgK": {
+    "low": 410.8,
+    "high": 415,
+    "median": 412.9
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C(C[*])N1C3=C(C=CC=C3)C2=C1C=CC=C2",
+   "names": [
+    "PVK"
+   ],
+   "tgK": {
+    "low": 471.2,
+    "high": 471.2,
+    "median": 471.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C(C1=CC=C(C(OCCCO[*])=O)C=C1)=O",
+   "names": [
+    "PTT",
+    "poly(propylene terephthalate)"
+   ],
+   "tgK": {
+    "low": 320.7,
+    "high": 335.9,
+    "median": 328.3
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C(C1=CC=C(C(OCCO[*])=O)C=C1)=O",
+   "names": [
+    "poly(ethylene terephthalate)",
+    "polyethylene terephthalate"
+   ],
+   "tgK": {
+    "low": 349.8,
+    "high": 355.2,
+    "median": 352.5
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C(CO[*])=O",
+   "names": [
+    "PGA",
+    "poly(glycolic acid)"
+   ],
+   "tgK": {
+    "low": 310.8,
+    "high": 317.2,
+    "median": 314
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C(F)(C[*])F",
+   "names": [
+    "PVDF",
+    "poly(vinylidene fluoride)",
+    "polyvinylidene fluoride"
+   ],
+   "tgK": {
+    "low": 224.1,
+    "high": 290.2,
+    "median": 241.8
+   },
+   "n": 4
+  },
+  {
+   "psmiles": "[*]C/C(C)=C/C[*]",
+   "names": [
+    "polyisoprene",
+    "trans-polyisoprene"
+   ],
+   "tgK": {
+    "low": 205.3,
+    "high": 215.9,
+    "median": 210.6
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C/C=C/C[*]",
+   "names": [
+    "PB",
+    "Polybutadiene, trans",
+    "polybutadiene"
+   ],
+   "tgK": {
+    "low": 192.3,
+    "high": 228.9,
+    "median": 206.1
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]C1=C(CCCCCC)C=C([*])S1",
+   "names": [
+    "P3HT",
+    "poly(3-hexylthiophene)"
+   ],
+   "tgK": {
+    "low": 316.6,
+    "high": 341.2,
+    "median": 328.9
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C1=C(OC)C=C(/C=C/[*])C(OCC(CC)CCCC)=C1",
+   "names": [
+    "MEH-PPV"
+   ],
+   "tgK": {
+    "low": 343.1,
+    "high": 343.1,
+    "median": 343.1
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C1=C2C(OCCO2)=C([*])S1",
+   "names": [
+    "PEDOT"
+   ],
+   "tgK": {
+    "low": 394.7,
+    "high": 394.7,
+    "median": 394.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C1=CC(C)=C(O[*])C(C)=C1",
+   "names": [
+    "PPO",
+    "poly(phenylene oxide)"
+   ],
+   "tgK": {
+    "low": 423.1,
+    "high": 439.4,
+    "median": 431.3
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C1=CC(CCCCCCCC)=C(C2=C(CCCCCCCC)C=C([*])C=C2)C=C1",
+   "names": [
+    "PFO"
+   ],
+   "tgK": {
+    "low": 340,
+    "high": 340,
+    "median": 340
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C1=CC=C([*])N1",
+   "names": [
+    "PPy",
+    "Poly(pyrrole)",
+    "polypyrrole"
+   ],
+   "tgK": {
+    "low": 343,
+    "high": 388.1,
+    "median": 378.6
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]C1=CC=C([*])S1",
+   "names": [
+    "polythiophene"
+   ],
+   "tgK": {
+    "low": 395.7,
+    "high": 395.7,
+    "median": 395.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]C1=CC=C(C(C)(C2=CC=C(OCC(C[*])O)C=C2)C)C=C1",
+   "names": [
+    "DGEBA",
+    "EP",
+    "epoxy"
+   ],
+   "tgK": {
+    "low": 378.7,
+    "high": 412.9,
+    "median": 390.6
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]C1=CC=C(C(OCCOC([*])=O)=O)C=C1",
+   "names": [
+    "PET",
+    "poly(ethylene terephthalate )",
+    "poly(ethylene terephthalate)",
+    "polyester",
+    "polyesters"
+   ],
+   "tgK": {
+    "low": 327.3,
+    "high": 353,
+    "median": 350.8
+   },
+   "n": 5
+  },
+  {
+   "psmiles": "[*]C1=CC=C(S[*])C=C1",
+   "names": [
+    "PPS",
+    "poly(p-phenylene sulfide)"
+   ],
+   "tgK": {
+    "low": 363.1,
+    "high": 363.1,
+    "median": 363.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]C2=NC1=CC(N=C(C4=CC=C([*])C=C4)O3)=C3C=C1O2",
+   "names": [
+    "PBO"
+   ],
+   "tgK": {
+    "low": 410.1,
+    "high": 410.1,
+    "median": 410.1
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]CC([*])(C=C)C",
+   "names": [
+    "NR",
+    "PI"
+   ],
+   "tgK": {
+    "low": 215.8,
+    "high": 536.7,
+    "median": 376.3
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC([*])C(O)=O",
+   "names": [
+    "PAA",
+    "poly(acrylic acid )",
+    "poly(acrylic acid)"
+   ],
+   "tgK": {
+    "low": 377,
+    "high": 384.5,
+    "median": 378.3
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]CC([*])C#N",
+   "names": [
+    "PAN",
+    "Syndiotactic Polyacrylonitrile (PAN)",
+    "polyacrylonitrile"
+   ],
+   "tgK": {
+    "low": 370.4,
+    "high": 398,
+    "median": 371.9
+   },
+   "n": 4
+  },
+  {
+   "psmiles": "[*]CC([*])O",
+   "names": [
+    "PVA",
+    "PVOH",
+    "poly(vinyl alcohol)",
+    "polyvinyl alcohol"
+   ],
+   "tgK": {
+    "low": 341.9,
+    "high": 356.1,
+    "median": 346.7
+   },
+   "n": 5
+  },
+  {
+   "psmiles": "[*]CC([*])OC(C)=O",
+   "names": [
+    "PVAc",
+    "poly(vinyl acetate)"
+   ],
+   "tgK": {
+    "low": 308.2,
+    "high": 310.1,
+    "median": 309.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C(N(C)C)=O)[*]",
+   "names": [
+    "PDMA",
+    "Poly(N,N-dimethylacrylamide) (PDMAA)"
+   ],
+   "tgK": {
+    "low": 332.9,
+    "high": 362,
+    "median": 347.5
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C(N)=O)[*]",
+   "names": [
+    "PAAm",
+    "PAM",
+    "Poly(acrylamide)",
+    "polyacrylamide"
+   ],
+   "tgK": {
+    "low": 410.6,
+    "high": 440.3,
+    "median": 434.9
+   },
+   "n": 4
+  },
+  {
+   "psmiles": "[*]CC(C(NC(C)C)=O)[*]",
+   "names": [
+    "NIPAAm",
+    "NIPAM",
+    "PNIPAAM",
+    "PNIPAAm",
+    "PNIPAM",
+    "PNIPAm",
+    "Poly(N -isopropylacrylamide)",
+    "Poly(N-isopropylacrylamide)_(PNIPAM)",
+    "pNIPAM",
+    "poly(N -isopropylacrylamide)",
+    "poly(N-isopropylacrylamide)",
+    "poly(NIPAAm)"
+   ],
+   "tgK": {
+    "low": 351.7,
+    "high": 414.8,
+    "median": 396.7
+   },
+   "n": 13
+  },
+  {
+   "psmiles": "[*]CC(C(OCCCC)=O)[*]",
+   "names": [
+    "PBA",
+    "Poly(butyl acrylate)"
+   ],
+   "tgK": {
+    "low": 218.5,
+    "high": 227.6,
+    "median": 223.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C)([*])C",
+   "names": [
+    "PIB",
+    "polyisobutylene"
+   ],
+   "tgK": {
+    "low": 200.4,
+    "high": 211.9,
+    "median": 206.2
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C)(C(O)=O)[*]",
+   "names": [
+    "PMA",
+    "PMAA",
+    "poly(methacrylic acid)"
+   ],
+   "tgK": {
+    "low": 286,
+    "high": 501.6,
+    "median": 453.5
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]CC(C)(C(OCC)=O)[*]",
+   "names": [
+    "PEMA",
+    "Poly(ethyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 338,
+    "high": 340.3,
+    "median": 339.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C)(C(OCC1CO1)=O)[*]",
+   "names": [
+    "PGMA"
+   ],
+   "tgK": {
+    "low": 344.9,
+    "high": 344.9,
+    "median": 344.9
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]CC(C)(C(OCCCC)=O)[*]",
+   "names": [
+    "PBMA",
+    "poly(butyl methacrylate )"
+   ],
+   "tgK": {
+    "low": 289.3,
+    "high": 299.9,
+    "median": 294.6
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C)(C(OCCN(C)C)=O)[*]",
+   "names": [
+    "PDMAEMA",
+    "Poly(2-(dimethylamino)ethyl methacrylate) (PDMAEMA)"
+   ],
+   "tgK": {
+    "low": 292,
+    "high": 294.2,
+    "median": 293.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C)(C(OCCO)=O)[*]",
+   "names": [
+    "PHEMA",
+    "poly(2-hydroxyethyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 347.8,
+    "high": 360.5,
+    "median": 354.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(C)[*]",
+   "names": [
+    "PP",
+    "Polypropylene",
+    "iPP",
+    "isotactic polypropylene",
+    "polypropylene"
+   ],
+   "tgK": {
+    "low": 254.1,
+    "high": 278.7,
+    "median": 272
+   },
+   "n": 6
+  },
+  {
+   "psmiles": "[*]CC(C1=CC=C(S(O)(=O)=O)C=C1)[*]",
+   "names": [
+    "PSS"
+   ],
+   "tgK": {
+    "low": 373.5,
+    "high": 373.5,
+    "median": 373.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]CC(C1=CC=CC=N1)[*]",
+   "names": [
+    "P2VP",
+    "Poly(2-vinylpyridine)"
+   ],
+   "tgK": {
+    "low": 372.6,
+    "high": 377,
+    "median": 374.8
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(CC(C)C)[*]",
+   "names": [
+    "PMP",
+    "polymethylpentene"
+   ],
+   "tgK": {
+    "low": 305.8,
+    "high": 327.7,
+    "median": 316.8
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(Cl)[*]",
+   "names": [
+    "PVC",
+    "chlorinated poly(vinyl chloride)",
+    "poly(vinyl chloride)"
+   ],
+   "tgK": {
+    "low": 348.8,
+    "high": 365.2,
+    "median": 348.8
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]CC(N1CCCC1=O)[*]",
+   "names": [
+    "PVP",
+    "poly(N-vinyl pyrrolidone)"
+   ],
+   "tgK": {
+    "low": 388.8,
+    "high": 420.4,
+    "median": 404.6
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC(OC)[*]",
+   "names": [
+    "PVME",
+    "poly(vinyl methyl ether)"
+   ],
+   "tgK": {
+    "low": 247.1,
+    "high": 249.7,
+    "median": 248.4
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CC[*]",
+   "names": [
+    "HDPE",
+    "High-density polyethylene (HDPE)",
+    "LDPE",
+    "LLDPE",
+    "PE",
+    "UHMWPE",
+    "high-density polyethylene",
+    "low-density polyethylene",
+    "ultrahigh molecular weight polyethylene"
+   ],
+   "tgK": {
+    "low": 148,
+    "high": 252.9,
+    "median": 202.8
+   },
+   "n": 9
+  },
+  {
+   "psmiles": "[*]CCCCO[*]",
+   "names": [
+    "PTMG",
+    "PTMO",
+    "poly(tetramethylene glycol)"
+   ],
+   "tgK": {
+    "low": 193.7,
+    "high": 207.8,
+    "median": 202.8
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "[*]CCN[*]",
+   "names": [
+    "PEI",
+    "Poly(ethylene imine )"
+   ],
+   "tgK": {
+    "low": 220,
+    "high": 486.8,
+    "median": 353.4
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]CCO[*]",
+   "names": [
+    "PEG",
+    "PEO",
+    "POE",
+    "poly(ethylene glycol)",
+    "poly(ethylene oxide)",
+    "poly(oxyethylene)",
+    "polyethylene glycol"
+   ],
+   "tgK": {
+    "low": 218.3,
+    "high": 320.3,
+    "median": 260.4
+   },
+   "n": 7
+  },
+  {
+   "psmiles": "[*]NC1=CC=C([*])C=C1",
+   "names": [
+    "PANI",
+    "polyaniline"
+   ],
+   "tgK": {
+    "low": 381.7,
+    "high": 403.1,
+    "median": 392.4
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "[*]NCCCCCC([*])=O",
+   "names": [
+    "PA",
+    "PA 6",
+    "PA-6",
+    "PA6",
+    "nylon",
+    "nylon 6",
+    "polyamide",
+    "polyamide 6",
+    "polyamides"
+   ],
+   "tgK": {
+    "low": 321,
+    "high": 505.3,
+    "median": 328.3
+   },
+   "n": 9
+  },
+  {
+   "psmiles": "[*]NCCCCCCCCCCC([*])=O",
+   "names": [
+    "PA11"
+   ],
+   "tgK": {
+    "low": 319.5,
+    "high": 319.5,
+    "median": 319.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]NCCCCCCCCCCCC([*])=O",
+   "names": [
+    "PA12"
+   ],
+   "tgK": {
+    "low": 319.2,
+    "high": 319.2,
+    "median": 319.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OC(C1=CC=C(C(OCC[*])=O)O1)=O",
+   "names": [
+    "PEF"
+   ],
+   "tgK": {
+    "low": 358.2,
+    "high": 358.2,
+    "median": 358.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OC1=CC=C(C(C)(C2=CC=C(OC3=CC=C(S(=O)(C4=CC=C([*])C=C4)=O)C=C3)C=C2)C)C=C1",
+   "names": [
+    "PSF",
+    "PSU",
+    "PSf",
+    "polysulfone"
+   ],
+   "tgK": {
+    "low": 458.4,
+    "high": 461.3,
+    "median": 459.4
+   },
+   "n": 5
+  },
+  {
+   "psmiles": "[*]OC1=CC=C(C(C2=CC=C(C(C3=CC=C([*])C=C3)=O)C=C2)=O)C=C1",
+   "names": [
+    "PEKK"
+   ],
+   "tgK": {
+    "low": 432.8,
+    "high": 432.8,
+    "median": 432.8
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OC1=CC=C(S(=O)(C2=CC=C([*])C=C2)=O)C=C1",
+   "names": [
+    "polyethersulfone"
+   ],
+   "tgK": {
+    "low": 492.7,
+    "high": 492.7,
+    "median": 492.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OCC(C)O[*]",
+   "names": [
+    "PPG"
+   ],
+   "tgK": {
+    "low": 218.4,
+    "high": 218.4,
+    "median": 218.4
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OCCCCCC([*])=O",
+   "names": [
+    "PCL",
+    "Polycaprolactone",
+    "poly(\\uc0\\u949 -caprolactone)",
+    "poly(ε-caprolactone)",
+    "polycaprolactone"
+   ],
+   "tgK": {
+    "low": 213.4,
+    "high": 272.6,
+    "median": 214.9
+   },
+   "n": 5
+  },
+  {
+   "psmiles": "[*]OCCCCOC(C1=CC=C(C([*])=O)C=C1)=O",
+   "names": [
+    "PBT"
+   ],
+   "tgK": {
+    "low": 320.1,
+    "high": 320.1,
+    "median": 320.1
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OCCCCOC(CCC([*])=O)=O",
+   "names": [
+    "PBS"
+   ],
+   "tgK": {
+    "low": 243.1,
+    "high": 243.1,
+    "median": 243.1
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OCCCOC([*])=O",
+   "names": [
+    "PTMC"
+   ],
+   "tgK": {
+    "low": 256.2,
+    "high": 256.2,
+    "median": 256.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[*]OCCOC(CCC([*])=O)=O",
+   "names": [
+    "PES"
+   ],
+   "tgK": {
+    "low": 485.5,
+    "high": 485.5,
+    "median": 485.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "[H][C@@]1(C[*])C([H])(CO)O[C@](CO[*])([H])[C@@]([H])(NC(C)=O)[C@@](O)1[H]",
+   "names": [
+    "chitin"
+   ],
+   "tgK": {
+    "low": 482.2,
+    "high": 482.2,
+    "median": 482.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*[C@]12C[C@]3(*)C[C@](CCCC)(C1)C[C@](CCCC)(C2)C3",
+   "names": [
+    "poly(1,3-adamantane)s"
+   ],
+   "tgK": {
+    "low": 412,
+    "high": 412,
+    "median": 412
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*[Si](*)(C)c1ccccc1",
+   "names": [
+    "polymethylphenylsilylene"
+   ],
+   "tgK": {
+    "low": 244.2,
+    "high": 244.2,
+    "median": 244.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*/C=C(\\*)c1ccc(OCC(O)CCCC)cc1",
+   "names": [
+    "Poly(phenylacetylene)"
+   ],
+   "tgK": {
+    "low": 324,
+    "high": 324,
+    "median": 324
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*=CC1CC(C=*)C2C(=O)N(c3ccccc3)C(=O)C12",
+   "names": [
+    "Poly-PhNDI"
+   ],
+   "tgK": {
+    "low": 495,
+    "high": 495,
+    "median": 495
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(=O)c1cc(C(c2ccc(OC)c(C(=O)c3ccc(-c4ccc(*)cc4)cc3)c2)(C(F)(F)F)C(F)(F)F)ccc1OC",
+   "names": [
+    "Poly[biphenyl-4,4 \\'91 -diylcarbonyl(6-methoxy-1,3-phenylene)[bis(trifluoromethyl)methylene](4-methoxy-1,3-phenylene)carbonyl ] ( P3 )"
+   ],
+   "tgK": {
+    "low": 463,
+    "high": 463,
+    "median": 463
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)(F)C(*)(F)Cl",
+   "names": [
+    "Polychlorotrifluoroethylene_(PCTFE)"
+   ],
+   "tgK": {
+    "low": 325,
+    "high": 325,
+    "median": 325
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)(F)C(F)(F)C(F)(F)C(*)(F)C(F)(F)F",
+   "names": [
+    "fluorinated ethylene-propylene copolymer"
+   ],
+   "tgK": {
+    "low": 353.2,
+    "high": 353.2,
+    "median": 353.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)(F)C(F)(F)C(F)(OC(F)(F)C(F)(F)C(F)(F)F)C(*)(F)F",
+   "names": [
+    "perfluoroalkoxy resin"
+   ],
+   "tgK": {
+    "low": 281.7,
+    "high": 281.7,
+    "median": 281.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)(F)C(F)(F)C(F)(OC(F)(F)C(F)(OC(F)(F)C(F)(F)S(=O)(=O)[O-])C(F)(F)F)C(*)(F)F",
+   "names": [
+    "perfluorinated ionomer"
+   ],
+   "tgK": {
+    "low": 410.7,
+    "high": 410.7,
+    "median": 410.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)(F)C(F)(F)C1(F)OC(C(F)(F)F)(C(F)(F)F)OC1(*)F",
+   "names": [
+    "poly(tetrafluoroethylene-co-2,2-bis(trifluoromethyl)-4,5-difluoro-1,3-dioxole)"
+   ],
+   "tgK": {
+    "low": 473.2,
+    "high": 473.2,
+    "median": 473.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)C(*)(F)C(=O)OC",
+   "names": [
+    "poly(\\uc0\\u945 -fluoroacrylate)s"
+   ],
+   "tgK": {
+    "low": 413,
+    "high": 413,
+    "median": 413
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C(F)C(*)(F)C(=O)OC(C(F)(F)F)C(F)(F)F",
+   "names": [
+    "poly(hexafluoroisopropyl \\uc0\\u945 ,\\u946 -difluoroacrylate )"
+   ],
+   "tgK": {
+    "low": 371,
+    "high": 371,
+    "median": 371
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C/C=C(/C)C*",
+   "names": [
+    "cis-polyisoprene"
+   ],
+   "tgK": {
+    "low": 209.7,
+    "high": 209.7,
+    "median": 209.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C/C=C(\\Cl)C*",
+   "names": [
+    "polychloroprene"
+   ],
+   "tgK": {
+    "low": 226.6,
+    "high": 226.6,
+    "median": 226.6
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C/C=C\\C*",
+   "names": [
+    "Polybutadiene,_cis"
+   ],
+   "tgK": {
+    "low": 279,
+    "high": 279,
+    "median": 279
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C1C2CCC(C2)C1*",
+   "names": [
+    "polynorbornene"
+   ],
+   "tgK": {
+    "low": 313.2,
+    "high": 313.2,
+    "median": 313.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*C1c2cccc3cccc(c23)C1*",
+   "names": [
+    "Polyacenaphthylene"
+   ],
+   "tgK": {
+    "low": 487,
+    "high": 487,
+    "median": 487
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1cc(-c2cccc(OCCC(C)CCCC(C)C)n2)c(*)s1",
+   "names": [
+    "poly(3-(4\\uc0\\u8242 -(3\\u8242 \\u8242 ,7\\u8242 \\u8242 -dimethyloctoxy)-3\\u8242 -pyridinyl)thiophene)"
+   ],
+   "tgK": {
+    "low": 293,
+    "high": 293,
+    "median": 293
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1ccc(-c2ccc(*)[nH]2)[nH]1",
+   "names": [
+    "polypyrrole"
+   ],
+   "tgK": {
+    "low": 353.2,
+    "high": 353.2,
+    "median": 353.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1ccc(-c2ccc(C(*)(C(F)(F)F)C(F)(F)F)cc2)cc1",
+   "names": [
+    "poly[[1,1 \\'91 -biphenyl]-4,4 \\'91 -diyl[2,2,2-trifluoro-1-(trifluoromethyl)ethylidene] ]"
+   ],
+   "tgK": {
+    "low": 528,
+    "high": 528,
+    "median": 528
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1ccc(*)cc1",
+   "names": [
+    "poly(1,4-phenylene)"
+   ],
+   "tgK": {
+    "low": 438.2,
+    "high": 438.2,
+    "median": 438.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1ccc2c(c1)C(CCCCCCCC)(CCCCCCCC)c1cc(*)ccc1-2",
+   "names": [
+    "poly(9,9-dioctylfluorene)"
+   ],
+   "tgK": {
+    "low": 348,
+    "high": 348,
+    "median": 348
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1ccc2c3ccc(*)cc3n(-c3ccc(OCC(CC)CCCC)cc3)c2c1",
+   "names": [
+    "Poly(N-arylcarbazol-2,7-ylene)"
+   ],
+   "tgK": {
+    "low": 423,
+    "high": 423,
+    "median": 423
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1cccc2c(N3C(=O)c4ccc(C(c5ccc6c(c5)C(=O)N(*)C6=O)(C(F)(F)F)C(F)(F)F)cc4C3=O)cccc12",
+   "names": [
+    "Polyimide"
+   ],
+   "tgK": {
+    "low": 555.7,
+    "high": 555.7,
+    "median": 555.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*c1sc(*)c2nc(CCCCCC)c(CCCCCC)nc12",
+   "names": [
+    "poly(thieno[3,4-b]pyrazine)s"
+   ],
+   "tgK": {
+    "low": 369,
+    "high": 369,
+    "median": 369
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)[O-].[Na+]",
+   "names": [
+    "Poly(sodium methacrylate)"
+   ],
+   "tgK": {
+    "low": 583,
+    "high": 583,
+    "median": 583
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)NC(C)C",
+   "names": [
+    "poly(N-isopropylacrylamide)"
+   ],
+   "tgK": {
+    "low": 408,
+    "high": 408,
+    "median": 408
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)O[Si](C)(C)C",
+   "names": [
+    "Poly(trimethylsilyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 341,
+    "high": 341,
+    "median": 341
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OC(C)(C)C",
+   "names": [
+    "Poly(tert-butyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 391,
+    "high": 391,
+    "median": 391
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OC(C)C",
+   "names": [
+    "Poly(isopropyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 354,
+    "high": 354,
+    "median": 354
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OC1CC(C)(C)N([O])C(C)(C)C1",
+   "names": [
+    "Poly(1-oxy-2,2,6,6-tetramethylpiperidin-4-yl methacrylate )"
+   ],
+   "tgK": {
+    "low": 344,
+    "high": 344,
+    "median": 344
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)Oc1ccccc1",
+   "names": [
+    "Poly(phenyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 383,
+    "high": 383,
+    "median": 383
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OC1CCCCC1",
+   "names": [
+    "Poly(cyclohexyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 365,
+    "high": 365,
+    "median": 365
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCC(C)C",
+   "names": [
+    "Poly(isobutyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 326,
+    "high": 326,
+    "median": 326
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCC(C)O",
+   "names": [
+    "Poly(2-hydroxypropyl methacrylate)_(HPMA)"
+   ],
+   "tgK": {
+    "low": 349,
+    "high": 349,
+    "median": 349
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCC(CC)CCCC",
+   "names": [
+    "Poly(2-ethylhexyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 263,
+    "high": 263,
+    "median": 263
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCc1ccccc1",
+   "names": [
+    "poly(benzyl methacrylate )"
+   ],
+   "tgK": {
+    "low": 327,
+    "high": 327,
+    "median": 327
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCC",
+   "names": [
+    "Poly(propyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 311,
+    "high": 311,
+    "median": 311
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCCCCC",
+   "names": [
+    "Poly(hexyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 260.5,
+    "high": 260.5,
+    "median": 260.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCCCCCCC",
+   "names": [
+    "Poly(octyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 242,
+    "high": 242,
+    "median": 242
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCCCCCCCCCCC",
+   "names": [
+    "Poly(dodecyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 209.5,
+    "high": 209.5,
+    "median": 209.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCCCCCCCCCCCCCCC",
+   "names": [
+    "Poly(hexadecyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 288,
+    "high": 288,
+    "median": 288
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCCCCCCCCCCCCCCCCC",
+   "names": [
+    "Poly(octadecyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 173,
+    "high": 173,
+    "median": 173
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCN(CC)CC",
+   "names": [
+    "Poly[2-(diethylamino)ethyl methacrylate]"
+   ],
+   "tgK": {
+    "low": 293,
+    "high": 293,
+    "median": 293
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(=O)OCCNC(C)(C)C",
+   "names": [
+    "Poly[2-(tert-butylamino)ethyl methacrylate]"
+   ],
+   "tgK": {
+    "low": 306,
+    "high": 306,
+    "median": 306
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C(N)=O",
+   "names": [
+    "Thermoresponsive Poly(methacrylamide)"
+   ],
+   "tgK": {
+    "low": 528,
+    "high": 528,
+    "median": 528
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)C#N",
+   "names": [
+    "polymethacrylonitrile"
+   ],
+   "tgK": {
+    "low": 393.1,
+    "high": 393.1,
+    "median": 393.1
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)c1ccc(C)cc1",
+   "names": [
+    "poly(\\uc0\\u945 -methyl-p-methylstyrene)"
+   ],
+   "tgK": {
+    "low": 456,
+    "high": 456,
+    "median": 456
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C)c1ccccc1",
+   "names": [
+    "poly(\\uc0\\u945 -methylstyrene)"
+   ],
+   "tgK": {
+    "low": 369.5,
+    "high": 369.5,
+    "median": 369.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(C#N)C(=O)OCC",
+   "names": [
+    "cyanoacrylate"
+   ],
+   "tgK": {
+    "low": 358.2,
+    "high": 358.2,
+    "median": 358.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(c1ccccc1)C(C)(C)C",
+   "names": [
+    "poly(tert-butylstyrene)"
+   ],
+   "tgK": {
+    "low": 403,
+    "high": 403,
+    "median": 403
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)(Cl)Cl",
+   "names": [
+    "poly(vinylidene chloride)"
+   ],
+   "tgK": {
+    "low": 273.6,
+    "high": 273.6,
+    "median": 273.6
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)[O-].[K+]",
+   "names": [
+    "Poly(potassium acrylate)"
+   ],
+   "tgK": {
+    "low": 467,
+    "high": 467,
+    "median": 467
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)[O-].[Na+]",
+   "names": [
+    "Poly(sodium acrylate)"
+   ],
+   "tgK": {
+    "low": 503,
+    "high": 503,
+    "median": 503
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)c1ccccc1",
+   "names": [
+    "Poly(phenyl vinyl ketone)"
+   ],
+   "tgK": {
+    "low": 347,
+    "high": 347,
+    "median": 347
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)NC(C)(C)C",
+   "names": [
+    "Poly(N-tert-butylacrylamide)"
+   ],
+   "tgK": {
+    "low": 401,
+    "high": 401,
+    "median": 401
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)NC(C)(C)CS(=O)(=O)O",
+   "names": [
+    "Poly(2-acrylamido-2-methyl-1-propanesulfonic acid )"
+   ],
+   "tgK": {
+    "low": 448,
+    "high": 448,
+    "median": 448
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)NCC1COC(C)(C)O1",
+   "names": [
+    "Poly(N-acryloylmorpholine)"
+   ],
+   "tgK": {
+    "low": 423,
+    "high": 423,
+    "median": 423
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OC",
+   "names": [
+    "poly(methyl acrylate)"
+   ],
+   "tgK": {
+    "low": 281.8,
+    "high": 281.8,
+    "median": 281.8
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OC(C)(C)C",
+   "names": [
+    "Poly(tert-butyl acrylate)"
+   ],
+   "tgK": {
+    "low": 348,
+    "high": 348,
+    "median": 348
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OC(C)C",
+   "names": [
+    "isotactic Poly(isopropyl acrylate)"
+   ],
+   "tgK": {
+    "low": 262,
+    "high": 262,
+    "median": 262
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OC(C)CC",
+   "names": [
+    "Poly(sec-butyl acrylate)"
+   ],
+   "tgK": {
+    "low": 247,
+    "high": 247,
+    "median": 247
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OC1CCCCC1",
+   "names": [
+    "Poly(cyclohexyl acrylate)"
+   ],
+   "tgK": {
+    "low": 292,
+    "high": 292,
+    "median": 292
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCC",
+   "names": [
+    "poly(ethyl acrylate )"
+   ],
+   "tgK": {
+    "low": 250,
+    "high": 250,
+    "median": 250
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCC(C)C",
+   "names": [
+    "Poly(isobutyl acrylate)"
+   ],
+   "tgK": {
+    "low": 249,
+    "high": 249,
+    "median": 249
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCC(CC)CCCC",
+   "names": [
+    "Poly(2-ethylhexyl acrylate)"
+   ],
+   "tgK": {
+    "low": 223,
+    "high": 223,
+    "median": 223
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCC(F)(F)F",
+   "names": [
+    "Poly(2,2,2-trifluoroethyl acrylate)"
+   ],
+   "tgK": {
+    "low": 263,
+    "high": 263,
+    "median": 263
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCc1ccccc1",
+   "names": [
+    "Poly(benzyl acrylate)"
+   ],
+   "tgK": {
+    "low": 279,
+    "high": 279,
+    "median": 279
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCC#N",
+   "names": [
+    "Poly(2-cyanoethyl acrylate)"
+   ],
+   "tgK": {
+    "low": 277,
+    "high": 277,
+    "median": 277
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCCCCC",
+   "names": [
+    "Poly(hexyl acrylate)"
+   ],
+   "tgK": {
+    "low": 216,
+    "high": 216,
+    "median": 216
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCCCCCCCCCCC",
+   "names": [
+    "Poly(dodecyl acrylate)"
+   ],
+   "tgK": {
+    "low": 270,
+    "high": 270,
+    "median": 270
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCCCCCCCCCCCCCCC",
+   "names": [
+    "Poly(hexadecyl acrylate)"
+   ],
+   "tgK": {
+    "low": 308,
+    "high": 308,
+    "median": 308
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCOC",
+   "names": [
+    "Poly(2-methoxyethyl acrylate)"
+   ],
+   "tgK": {
+    "low": 223,
+    "high": 223,
+    "median": 223
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCOc1ccc(C(=O)Oc2ccc(OC)cc2)cc1",
+   "names": [
+    "poly(p-methoxyphenyl-p'-acryloyloxy benzoate )"
+   ],
+   "tgK": {
+    "low": 338,
+    "high": 338,
+    "median": 338
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C(=O)OCCOCC",
+   "names": [
+    "Poly(2-ethoxyethyl acrylate)"
+   ],
+   "tgK": {
+    "low": 223,
+    "high": 223,
+    "median": 223
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C#C",
+   "names": [
+    "polyacrylonitrile"
+   ],
+   "tgK": {
+    "low": 393,
+    "high": 393,
+    "median": 393
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1c(C)cc(C)cc1C",
+   "names": [
+    "Poly(2,4,6-trimethylstyrene)"
+   ],
+   "tgK": {
+    "low": 435,
+    "high": 435,
+    "median": 435
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1c(Cl)cccc1Cl",
+   "names": [
+    "Poly(2,6-dichlorostyrene)"
+   ],
+   "tgK": {
+    "low": 440,
+    "high": 440,
+    "median": 440
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1cc(C)cc(C)c1",
+   "names": [
+    "Poly(3,5-dimethylstyrene)"
+   ],
+   "tgK": {
+    "low": 377,
+    "high": 377,
+    "median": 377
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1cc(C)ccc1C",
+   "names": [
+    "Poly(2,5-dimethylstyrene)"
+   ],
+   "tgK": {
+    "low": 416,
+    "high": 416,
+    "median": 416
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(-c2ccccn2)cc1",
+   "names": [
+    "poly(2-(4-vinylphenyl)pyridine)"
+   ],
+   "tgK": {
+    "low": 434.4,
+    "high": 434.4,
+    "median": 434.4
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(Br)cc1",
+   "names": [
+    "Poly(4-bromostyrene)"
+   ],
+   "tgK": {
+    "low": 391,
+    "high": 391,
+    "median": 391
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(C(C)(C)C)cc1",
+   "names": [
+    "Poly(4-tert-butylstyrene)"
+   ],
+   "tgK": {
+    "low": 400,
+    "high": 400,
+    "median": 400
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(C)cc1",
+   "names": [
+    "poly(p-methylstyrene)"
+   ],
+   "tgK": {
+    "low": 373.3,
+    "high": 373.3,
+    "median": 373.3
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(C)cc1C",
+   "names": [
+    "Poly(2,4-dimethylstyrene)"
+   ],
+   "tgK": {
+    "low": 385,
+    "high": 385,
+    "median": 385
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(C#C)cc1",
+   "names": [
+    "poly(ethynylstyrene)"
+   ],
+   "tgK": {
+    "low": 426,
+    "high": 426,
+    "median": 426
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(C23C[C@H]4C[C@@H](C2)C[C@@H](C3)C4)cc1",
+   "names": [
+    "Poly[4-(1-adamantyl)styrene]"
+   ],
+   "tgK": {
+    "low": 490.5,
+    "high": 490.5,
+    "median": 490.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(CC#C)cc1",
+   "names": [
+    "poly(propargyloxystyrene)"
+   ],
+   "tgK": {
+    "low": 327,
+    "high": 327,
+    "median": 327
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(Cl)cc1",
+   "names": [
+    "Poly(4-chlorostyrene)"
+   ],
+   "tgK": {
+    "low": 383,
+    "high": 383,
+    "median": 383
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(F)cc1",
+   "names": [
+    "Poly(4-fluorostyrene)"
+   ],
+   "tgK": {
+    "low": 368,
+    "high": 368,
+    "median": 368
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(N([O])C(C)(C)C)cc1",
+   "names": [
+    "Poly(nitroxylstyrene)s"
+   ],
+   "tgK": {
+    "low": 383,
+    "high": 383,
+    "median": 383
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(OC(C)=O)cc1",
+   "names": [
+    "poly(4-acetoxystyrene)"
+   ],
+   "tgK": {
+    "low": 396,
+    "high": 396,
+    "median": 396
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(OC)cc1",
+   "names": [
+    "Poly(4-methoxystyrene)"
+   ],
+   "tgK": {
+    "low": 386,
+    "high": 386,
+    "median": 386
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(OCC)cc1",
+   "names": [
+    "Poly(4-ethoxystyrene)"
+   ],
+   "tgK": {
+    "low": 359,
+    "high": 359,
+    "median": 359
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc(OCC#C)cc1",
+   "names": [
+    "Poly(TMSpropargyloxystyrene)"
+   ],
+   "tgK": {
+    "low": 321,
+    "high": 321,
+    "median": 321
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccc2ccccc2c1",
+   "names": [
+    "Poly(2-vinylnaphthalene)"
+   ],
+   "tgK": {
+    "low": 424,
+    "high": 424,
+    "median": 424
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1cccc(C)c1",
+   "names": [
+    "Poly(3-methylstyrene)"
+   ],
+   "tgK": {
+    "low": 370,
+    "high": 370,
+    "median": 370
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1cccc(Cl)c1",
+   "names": [
+    "Poly(3-chlorostyrene)"
+   ],
+   "tgK": {
+    "low": 363,
+    "high": 363,
+    "median": 363
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1cccc2c1[nH]c1ccccc12",
+   "names": [
+    "Poly(vinyl carbazole)"
+   ],
+   "tgK": {
+    "low": 500,
+    "high": 500,
+    "median": 500
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)C1CCCCC1",
+   "names": [
+    "poly(vinylcyclohexane)"
+   ],
+   "tgK": {
+    "low": 420,
+    "high": 420,
+    "median": 420
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)c1ccccc1Cl",
+   "names": [
+    "Poly(2-chlorostyrene)"
+   ],
+   "tgK": {
+    "low": 392,
+    "high": 392,
+    "median": 392
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)CC",
+   "names": [
+    "Poly(1-butene)"
+   ],
+   "tgK": {
+    "low": 249,
+    "high": 249,
+    "median": 249
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)CCCCCC",
+   "names": [
+    "Poly(1-octene)"
+   ],
+   "tgK": {
+    "low": 210,
+    "high": 210,
+    "median": 210
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)CCCCCCCCCCCCCCCC",
+   "names": [
+    "Poly(1-octadecene)"
+   ],
+   "tgK": {
+    "low": 328,
+    "high": 328,
+    "median": 328
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)COCC1CO1",
+   "names": [
+    "Poly(allyl glycidyl ether)"
+   ],
+   "tgK": {
+    "low": 195,
+    "high": 195,
+    "median": 195
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)F",
+   "names": [
+    "poly(vinyl fluoride)"
+   ],
+   "tgK": {
+    "low": 310.1,
+    "high": 310.1,
+    "median": 310.1
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)N=C=O",
+   "names": [
+    "Poly(vinyl isocyanate)"
+   ],
+   "tgK": {
+    "low": 324,
+    "high": 324,
+    "median": 324
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)n1c2ccccc2c2ccccc21",
+   "names": [
+    "poly(N-vinyl carbazole)"
+   ],
+   "tgK": {
+    "low": 486.7,
+    "high": 486.7,
+    "median": 486.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)n1ccnc1",
+   "names": [
+    "poly(N-vinylimidazole)"
+   ],
+   "tgK": {
+    "low": 448,
+    "high": 448,
+    "median": 448
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)C(C)(C)C",
+   "names": [
+    "Poly(vinyl pivalate)"
+   ],
+   "tgK": {
+    "low": 359,
+    "high": 359,
+    "median": 359
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)C(F)(F)F",
+   "names": [
+    "Poly(vinyl trifluoroacetate)"
+   ],
+   "tgK": {
+    "low": 319,
+    "high": 319,
+    "median": 319
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)c1ccc(C(C)(C)C)cc1",
+   "names": [
+    "Poly(vinyl 4-tert-butylbenzoate)"
+   ],
+   "tgK": {
+    "low": 374,
+    "high": 374,
+    "median": 374
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)c1ccccc1",
+   "names": [
+    "Poly(vinyl benzoate)"
+   ],
+   "tgK": {
+    "low": 344,
+    "high": 344,
+    "median": 344
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)C1CCCCC1",
+   "names": [
+    "Poly(vinyl cyclohexanoate)"
+   ],
+   "tgK": {
+    "low": 349,
+    "high": 349,
+    "median": 349
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)CC",
+   "names": [
+    "Poly(vinyl propionate)"
+   ],
+   "tgK": {
+    "low": 283,
+    "high": 283,
+    "median": 283
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)CC(=O)[O-]",
+   "names": [
+    "Poly(vinyl malonate)"
+   ],
+   "tgK": {
+    "low": 244,
+    "high": 244,
+    "median": 244
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)CCC",
+   "names": [
+    "poly(vinyl butyrate)"
+   ],
+   "tgK": {
+    "low": 337.2,
+    "high": 337.2,
+    "median": 337.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(=O)CCCCC(=O)[O-]",
+   "names": [
+    "Poly(vinyl adipate)"
+   ],
+   "tgK": {
+    "low": 228,
+    "high": 228,
+    "median": 228
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC(C)(C)C",
+   "names": [
+    "Poly(tert-butyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 361,
+    "high": 361,
+    "median": 361
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OC1CCCCC1",
+   "names": [
+    "Poly(cyclohexyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 354,
+    "high": 354,
+    "median": 354
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OCC",
+   "names": [
+    "Poly(ethyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 230,
+    "high": 230,
+    "median": 230
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OCC(C)C",
+   "names": [
+    "Poly(isobutyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 254,
+    "high": 254,
+    "median": 254
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OCC(CC)CCCC",
+   "names": [
+    "Poly(2-ethylhexyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 207,
+    "high": 207,
+    "median": 207
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OCCC",
+   "names": [
+    "Poly(propyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 224,
+    "high": 224,
+    "median": 224
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OCCCC",
+   "names": [
+    "Poly(butyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 218,
+    "high": 218,
+    "median": 218
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(*)OCCCCCCCCCCCC",
+   "names": [
+    "Poly(dodecyl vinyl ether)"
+   ],
+   "tgK": {
+    "low": 211,
+    "high": 211,
+    "median": 211
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C)(CC(*)(C)C(=O)O)C(=O)OC",
+   "names": [
+    "poly(methacrylic acid-co-methyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 395.7,
+    "high": 395.7,
+    "median": 395.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C)(CC(*)C(=O)OCC)C(=O)OC",
+   "names": [
+    "poly(ethyl acrylate-co-methyl methacrylate)"
+   ],
+   "tgK": {
+    "low": 264.7,
+    "high": 264.7,
+    "median": 264.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C)CC(*)C",
+   "names": [
+    "isotactic-polypropylene"
+   ],
+   "tgK": {
+    "low": 263.2,
+    "high": 263.2,
+    "median": 263.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C)O*",
+   "names": [
+    "polypropylene glycol"
+   ],
+   "tgK": {
+    "low": 197.7,
+    "high": 197.7,
+    "median": 197.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C/C=C\\CCC(*)C=C)c1ccccc1",
+   "names": [
+    "poly(styrene-co-butadiene)"
+   ],
+   "tgK": {
+    "low": 233.2,
+    "high": 233.2,
+    "median": 233.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C/C=C\\CCC(C=C)CC(*)c1ccccc1)c1ccccc1",
+   "names": [
+    "styrene-butadiene-styrene triblock copolymer"
+   ],
+   "tgK": {
+    "low": 195.7,
+    "high": 195.7,
+    "median": 195.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C#N)C/C=C/CCC(*)C(=O)OC",
+   "names": [
+    "acrylonitrile-butadiene-acrylate copolymer"
+   ],
+   "tgK": {
+    "low": 427.2,
+    "high": 427.2,
+    "median": 427.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C#N)C/C=C/CCC(*)c1ccccc1",
+   "names": [
+    "poly(acrylonitrile-co-butadiene-co-styrene)"
+   ],
+   "tgK": {
+    "low": 377.7,
+    "high": 377.7,
+    "median": 377.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(C#N)CC(CC(*)C(=O)OC)c1ccccc1",
+   "names": [
+    "poly(acrylonitrile-co-styrene-co-acrylate)"
+   ],
+   "tgK": {
+    "low": 388.2,
+    "high": 388.2,
+    "median": 388.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(c1ccccc1)C1C(=O)OC(=O)C1*",
+   "names": [
+    "poly(styrene-co-maleic anhydride)"
+   ],
+   "tgK": {
+    "low": 420.2,
+    "high": 420.2,
+    "median": 420.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(CC(*)(C)C(=O)OC)c1ccccc1",
+   "names": [
+    "poly(styrene-co-methylmethacrylate)"
+   ],
+   "tgK": {
+    "low": 375.2,
+    "high": 375.2,
+    "median": 375.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(CC(*)(C)c1ccccc1)c1ccccc1",
+   "names": [
+    "poly(styrene-co-α-methylstyrene)"
+   ],
+   "tgK": {
+    "low": 320.7,
+    "high": 320.7,
+    "median": 320.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(CC(*)C#N)c1ccccc1",
+   "names": [
+    "poly(styrene-co-acrylonitrile)"
+   ],
+   "tgK": {
+    "low": 384.2,
+    "high": 384.2,
+    "median": 384.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(CC(*)c1ccccc1)c1ccccc1",
+   "names": [
+    "isotactic-polystyrene"
+   ],
+   "tgK": {
+    "low": 363.2,
+    "high": 363.2,
+    "median": 363.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(CC(C)(CC(*)(C)C(=O)OCC[N+](C)(C)C)C(=O)OC)C(=O)OCC.[Cl-]",
+   "names": [
+    "poly(ethyl acrylate-co-methyl methacrylate-co-triammonioethyl methacrylate chloride)"
+   ],
+   "tgK": {
+    "low": 333.2,
+    "high": 333.2,
+    "median": 333.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(CCCCCC(CC)CC(*)c1ccccc1)c1ccccc1",
+   "names": [
+    "styrene-ethylene-butylene-styrene triblock copolymer"
+   ],
+   "tgK": {
+    "low": 216.7,
+    "high": 216.7,
+    "median": 216.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(Cl)CC(*)OC(C)=O",
+   "names": [
+    "poly(vinyl chloride-co-vinyl acetate)"
+   ],
+   "tgK": {
+    "low": 339.7,
+    "high": 339.7,
+    "median": 339.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(COC1CC(C)(C)N([O])C(C)(C)C1)O*",
+   "names": [
+    "Poly(2,2,6,6-tetramethylpiperidin-1-oxyl-4-yl methacrylate )"
+   ],
+   "tgK": {
+    "low": 291,
+    "high": 291,
+    "median": 291
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(COCC=C)O*",
+   "names": [
+    "poly(allyl glycidyl ether )"
+   ],
+   "tgK": {
+    "low": 195,
+    "high": 195,
+    "median": 195
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(COCc1ccco1)OC(=O)O*",
+   "names": [
+    "PFGEC"
+   ],
+   "tgK": {
+    "low": 279.8,
+    "high": 279.8,
+    "median": 279.8
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CC(F)(F)C(F)(F)C(*)(F)C(F)(F)F",
+   "names": [
+    "poly(vinylidene fluoride-co-hexafluoropropylene)"
+   ],
+   "tgK": {
+    "low": 250.7,
+    "high": 250.7,
+    "median": 250.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Cc1ccc(C*)cc1",
+   "names": [
+    "poly(p-xylylene)"
+   ],
+   "tgK": {
+    "low": 508.2,
+    "high": 508.2,
+    "median": 508.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Cc1ccc(N(c2ccccc2)c2ccc(*)cc2)cc1",
+   "names": [
+    "poly(p-methylenetriphenylamine)"
+   ],
+   "tgK": {
+    "low": 431,
+    "high": 431,
+    "median": 431
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Cc1cccc(*)c1O",
+   "names": [
+    "phenol-formaldehyde resin"
+   ],
+   "tgK": {
+    "low": 473.2,
+    "high": 473.2,
+    "median": 473.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(*)(C)c1ccccc1",
+   "names": [
+    "poly(\\uc0\\u945 -methylstyrene)"
+   ],
+   "tgK": {
+    "low": 366,
+    "high": 366,
+    "median": 366
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(*)=O",
+   "names": [
+    "polyketone"
+   ],
+   "tgK": {
+    "low": 287.2,
+    "high": 287.2,
+    "median": 287.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(C)C*",
+   "names": [
+    "ethylene-propylene rubber"
+   ],
+   "tgK": {
+    "low": 221.2,
+    "high": 221.2,
+    "median": 221.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(C)CC1C2C/C(=C/C)C(C2)C1*",
+   "names": [
+    "ethylene-propylene diene terpolymer"
+   ],
+   "tgK": {
+    "low": 214.7,
+    "high": 214.7,
+    "median": 214.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(C*)CCCCCC",
+   "names": [
+    "very highly branched polyethylene"
+   ],
+   "tgK": {
+    "low": 232.7,
+    "high": 232.7,
+    "median": 232.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(C*)OC(C)=O",
+   "names": [
+    "ethylene-vinyl acetate copolymer"
+   ],
+   "tgK": {
+    "low": 233.2,
+    "high": 233.2,
+    "median": 233.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(F)(Cl)C(*)(F)F",
+   "names": [
+    "poly(ethylene-co-chlorotrifl uoroethylene)"
+   ],
+   "tgK": {
+    "low": 347.2,
+    "high": 347.2,
+    "median": 347.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(F)(F)C(*)(F)F",
+   "names": [
+    "poly(ethylene-co-tetrafl uoroethylene)"
+   ],
+   "tgK": {
+    "low": 358.2,
+    "high": 358.2,
+    "median": 358.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC(O)C*",
+   "names": [
+    "ethylene-vinyl alcohol copolymer"
+   ],
+   "tgK": {
+    "low": 331.2,
+    "high": 331.2,
+    "median": 331.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCC1C2CCC(C2)C1*",
+   "names": [
+    "cyclic olefin copolymer"
+   ],
+   "tgK": {
+    "low": 392.7,
+    "high": 392.7,
+    "median": 392.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCC(*)C(=O)O",
+   "names": [
+    "poly(ethylene-co-acrylic acid)"
+   ],
+   "tgK": {
+    "low": 302.2,
+    "high": 302.2,
+    "median": 302.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCC(*)C(=O)OC",
+   "names": [
+    "poly(ethylene-co-methyl acrylate)"
+   ],
+   "tgK": {
+    "low": 240.5,
+    "high": 240.5,
+    "median": 240.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCC(*)C(=O)OCC",
+   "names": [
+    "poly(ethylene-co-ethyl acrylate)"
+   ],
+   "tgK": {
+    "low": 240.2,
+    "high": 240.2,
+    "median": 240.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCC(*)C(=O)OCCCC",
+   "names": [
+    "poly(ethylene-co-n-butyl acrylate)"
+   ],
+   "tgK": {
+    "low": 221.2,
+    "high": 221.2,
+    "median": 221.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCC(*)Cl",
+   "names": [
+    "chlorinated polyethylene"
+   ],
+   "tgK": {
+    "low": 295.7,
+    "high": 295.7,
+    "median": 295.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCCCCCCCOC*",
+   "names": [
+    "Poly(1,2-epoxydecane)"
+   ],
+   "tgK": {
+    "low": 203,
+    "high": 203,
+    "median": 203
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCCCCCOC*",
+   "names": [
+    "Poly(1,2-epoxyoctane)"
+   ],
+   "tgK": {
+    "low": 206,
+    "high": 206,
+    "median": 206
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCCO*",
+   "names": [
+    "Poly(trimethylene oxide)"
+   ],
+   "tgK": {
+    "low": 195,
+    "high": 195,
+    "median": 195
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCN(*)C(=C)C(C)C",
+   "names": [
+    "Poly(2-isopropyl-2-oxazoline)s"
+   ],
+   "tgK": {
+    "low": 300,
+    "high": 300,
+    "median": 300
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCN(*)C(=O)CC",
+   "names": [
+    "poly(2-oxazoline)s"
+   ],
+   "tgK": {
+    "low": 249.5,
+    "high": 249.5,
+    "median": 249.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCOC*",
+   "names": [
+    "Poly(1,2-epoxybutane)"
+   ],
+   "tgK": {
+    "low": 203,
+    "high": 203,
+    "median": 203
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*CCOCC*",
+   "names": [
+    "Poly(vinyl formal)"
+   ],
+   "tgK": {
+    "low": 378,
+    "high": 378,
+    "median": 378
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*N=P(*)(OC)OC",
+   "names": [
+    "Poly(bismethoxyphosphazene)"
+   ],
+   "tgK": {
+    "low": 202.2,
+    "high": 202.2,
+    "median": 202.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*N=P(*)(Oc1ccc(-c2ccccc2)cc1)Oc1ccc(-c2ccccc2)cc1",
+   "names": [
+    "polyphosphazenes_2"
+   ],
+   "tgK": {
+    "low": 366,
+    "high": 366,
+    "median": 366
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*N=P(*)(Oc1ccccc1)Oc1ccc(-c2ccccc2)cc1",
+   "names": [
+    "polyphosphazenes_3"
+   ],
+   "tgK": {
+    "low": 316,
+    "high": 316,
+    "median": 316
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*N=P(*)(OCC(F)(F)F)OCC(F)(F)F",
+   "names": [
+    "polyphosphazenes_1"
+   ],
+   "tgK": {
+    "low": 208,
+    "high": 208,
+    "median": 208
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*N=P1(*)Oc2ccccc2-c2ccccc2O1",
+   "names": [
+    "poly(2,2\\uc0\\u8242 -dioxy-1,1\\u8242 -biphenyl)phosphazene"
+   ],
+   "tgK": {
+    "low": 433,
+    "high": 433,
+    "median": 433
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*NC(=O)c1ccc2c(c1)C(=O)N(c1ccc(Cc3ccc(*)cc3)cc1)C2=O",
+   "names": [
+    "polyamides"
+   ],
+   "tgK": {
+    "low": 511,
+    "high": 511,
+    "median": 511
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*NC(=O)OCCN(CCOC(=O)Nc1ccc(C)c(*)c1)c1ccc(/N=N/c2ccc([N+](=O)[O-])cc2)c(Br)c1",
+   "names": [
+    "polyurethanes.11"
+   ],
+   "tgK": {
+    "low": 413,
+    "high": 413,
+    "median": 413
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Nc1cccc(NC(=O)c2cccc(C(*)=O)c2)c1",
+   "names": [
+    "poly(m-phenylene isophthalamide)"
+   ],
+   "tgK": {
+    "low": 528.2,
+    "high": 528.2,
+    "median": 528.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*NCCCCCCNC(=O)c1ccc(C(=O)NCCCCCCNC(=O)c2cccc(C(*)=O)c2)cc1",
+   "names": [
+    "polyphthalamide"
+   ],
+   "tgK": {
+    "low": 402.7,
+    "high": 402.7,
+    "median": 402.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*O[C@H]1O[C@H](CO)[C@@H](O[C@H]2O[C@H](CO)[C@@H](*)[C@H](O)[C@H]2O)[C@H](O)[C@H]1O",
+   "names": [
+    "starch"
+   ],
+   "tgK": {
+    "low": 218.2,
+    "high": 218.2,
+    "median": 218.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*O[Si](*)(C)c1ccccc1",
+   "names": [
+    "Poly(methylphenylsiloxane)"
+   ],
+   "tgK": {
+    "low": 187,
+    "high": 187,
+    "median": 187
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*O[Si](*)(C)CCC(F)(F)F",
+   "names": [
+    "polymethyltrifluoropropylsiloxane"
+   ],
+   "tgK": {
+    "low": 202.7,
+    "high": 202.7,
+    "median": 202.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*O[SiH](*)C",
+   "names": [
+    "PMHS"
+   ],
+   "tgK": {
+    "low": 154,
+    "high": 154,
+    "median": 154
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(C(*)=O)C1CCCCC1",
+   "names": [
+    "poly(meso-dicyclohexylglycolide)"
+   ],
+   "tgK": {
+    "low": 369,
+    "high": 369,
+    "median": 369
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(C(=O)OC(C(*)=O)C(C)C)C(C)C",
+   "names": [
+    "polymer_tg_2"
+   ],
+   "tgK": {
+    "low": 314,
+    "high": 314,
+    "median": 314
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(C(=O)OC(C(*)=O)C1CCCCC1)C1CCCCC1",
+   "names": [
+    "polymer_tg_3"
+   ],
+   "tgK": {
+    "low": 371,
+    "high": 371,
+    "median": 371
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(C)(C)C(*)=O",
+   "names": [
+    "poly(tetramethyl glycolide )"
+   ],
+   "tgK": {
+    "low": 343,
+    "high": 343,
+    "median": 343
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(C)C(=O)OC(C)C(*)=O",
+   "names": [
+    "polymer_tg_1"
+   ],
+   "tgK": {
+    "low": 328,
+    "high": 328,
+    "median": 328
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(C)C(=O)OCC(*)=O",
+   "names": [
+    "poly(DL-lactide-co-glycolide)"
+   ],
+   "tgK": {
+    "low": 323.2,
+    "high": 323.2,
+    "median": 323.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(CC)CC(=O)OC(C)CC(*)=O",
+   "names": [
+    "poly(3-hydroxybutyrate-co-3-hydroxyvalerate)"
+   ],
+   "tgK": {
+    "low": 256.8,
+    "high": 256.8,
+    "median": 256.8
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC(COCCC)C(COCCC)OC(*)=O",
+   "names": [
+    "poly(indene carbonate)s"
+   ],
+   "tgK": {
+    "low": 423,
+    "high": 423,
+    "median": 423
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(CO)OC(OC2C(CO)OC(*)C(O)C2O)C(O)C1O",
+   "names": [
+    "cellulose"
+   ],
+   "tgK": {
+    "low": 505.7,
+    "high": 505.7,
+    "median": 505.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(CO)OC(OC2C(CO)OC(*)C(OC)C2O)C(O)C1OCCCO",
+   "names": [
+    "hydroxypropyl methylcellulose"
+   ],
+   "tgK": {
+    "low": 443.2,
+    "high": 443.2,
+    "median": 443.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(CO)OC(OC2C(CO)OC(*)C(OCC)C2O)C(O)C1OCC",
+   "names": [
+    "ethyl cellulose"
+   ],
+   "tgK": {
+    "low": 365.7,
+    "high": 365.7,
+    "median": 365.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(CO)OC(OC2C(CO)OC(*)C(OCCCO)C2O)C(O)C1OCCCO",
+   "names": [
+    "hydroxypropyl cellulose"
+   ],
+   "tgK": {
+    "low": 267.6,
+    "high": 267.6,
+    "median": 267.6
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(CO)OC(OC2C(CO)OC(*)C(OCCO)C2O)C(O)C1OCCO",
+   "names": [
+    "hydroxyethyl cellulose"
+   ],
+   "tgK": {
+    "low": 395.7,
+    "high": 395.7,
+    "median": 395.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(COC(=O)CC)OC(OC2C(COC(=O)CC)OC(*)C(O)C2OC(C)=O)C(O)C1OC(C)=O",
+   "names": [
+    "cellulose acetate propionate"
+   ],
+   "tgK": {
+    "low": 416.7,
+    "high": 416.7,
+    "median": 416.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(COC(=O)CCC)OC(OC2C(COC(=O)CCC)OC(*)C(OC(=O)CCC)C2O)C(O)C1OC(=O)CCC",
+   "names": [
+    "cellulose butyrate"
+   ],
+   "tgK": {
+    "low": 391.2,
+    "high": 391.2,
+    "median": 391.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(COC(C)=O)OC(OC2C(COC(C)=O)OC(*)C(O)C2OC(=O)c2ccccc2C(=O)O)C(O)C1OC(=O)c1ccccc1C(=O)O",
+   "names": [
+    "cellulose acetate phthalate"
+   ],
+   "tgK": {
+    "low": 418.7,
+    "high": 418.7,
+    "median": 418.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(COC(C)=O)OC(OC2C(COC(C)=O)OC(*)C(O)C2OC(C)=O)C(O)C1OC(C)=O",
+   "names": [
+    "cellulose acetate"
+   ],
+   "tgK": {
+    "low": 461.2,
+    "high": 461.2,
+    "median": 461.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(COC(C)=O)OC(OC2C(COC(C)=O)OC(*)C(OC(=O)CCC)C2O)C(O)C1OC(=O)CCC",
+   "names": [
+    "cellulose acetate butyrate"
+   ],
+   "tgK": {
+    "low": 396.2,
+    "high": 396.2,
+    "median": 396.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1C(O)C(OC2C3COC2C(O)C(*)O3)OC(CO)C1OS(=O)(=O)[O-]",
+   "names": [
+    "carrageenan"
+   ],
+   "tgK": {
+    "low": 266.2,
+    "high": 266.2,
+    "median": 266.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Oc1cc(C)c(O*)c(C)c1",
+   "names": [
+    "Poly(2,6-dimethyl-1,4-phenylene oxide) (PPO)"
+   ],
+   "tgK": {
+    "low": 440,
+    "high": 440,
+    "median": 440
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Oc1ccc(-c2nn(-c3c(F)c(F)c(*)c(F)c3F)c(=O)c3ccccc23)cc1",
+   "names": [
+    "Fluorinated Poly(phthalazinone ether)"
+   ],
+   "tgK": {
+    "low": 589,
+    "high": 589,
+    "median": 589
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Oc1ccc(-c2nn(-c3ccc(Oc4ccc(*)cc4)cc3)c(=O)c3ccccc23)cc1",
+   "names": [
+    "Poly(phthalazinone ether)s"
+   ],
+   "tgK": {
+    "low": 513,
+    "high": 513,
+    "median": 513
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Oc1ccc(C(C)(C)c2ccc(O*)cc2)cc1",
+   "names": [
+    "Poly(Bisphenol A carbonate) (PC)"
+   ],
+   "tgK": {
+    "low": 447,
+    "high": 447,
+    "median": 447
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Oc1ccc(Oc2ccc(S(=O)(=O)c3ccc(*)cc3)cc2)cc1",
+   "names": [
+    "poly(aryl ether sulfone )"
+   ],
+   "tgK": {
+    "low": 496,
+    "high": 496,
+    "median": 496
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*Oc1ccc(S(=O)(=O)c2ccc(Oc3ccc(-c4ccc(*)cc4)cc3)cc2)cc1",
+   "names": [
+    "poly(phenylene sulfone)"
+   ],
+   "tgK": {
+    "low": 493.2,
+    "high": 493.2,
+    "median": 493.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1OC(CO)C(*)C(O)C1N",
+   "names": [
+    "chitosan"
+   ],
+   "tgK": {
+    "low": 440.7,
+    "high": 440.7,
+    "median": 440.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1OC(CO)C(CC2OC(CO)C(*)C(O[N+](=O)[O-])C2O)C(O)C1O[N+](=O)[O-]",
+   "names": [
+    "cellulose nitrate"
+   ],
+   "tgK": {
+    "low": 332.7,
+    "high": 332.7,
+    "median": 332.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OC1OC(COC(C)=O)C(OC2OC(COC(C)=O)C(*)C(OC(C)=O)C2OC(C)=O)C(OC(C)=O)C1OC(C)=O",
+   "names": [
+    "cellulose triacetate"
+   ],
+   "tgK": {
+    "low": 430.7,
+    "high": 430.7,
+    "median": 430.7
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCC(=O)OCC(*)=O",
+   "names": [
+    "polylactide"
+   ],
+   "tgK": {
+    "low": 330,
+    "high": 330,
+    "median": 330
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCC(C)(C)COC(=O)c1cccc(C(=O)OCC2CCC(COC(=O)/C=C\\C(*)=O)CC2)c1",
+   "names": [
+    "unsaturated polyester"
+   ],
+   "tgK": {
+    "low": 212.2,
+    "high": 212.2,
+    "median": 212.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCC(C)(COC(*)=O)C(=O)NCC(C)O",
+   "names": [
+    "PMHPAC27 [Poly(5-methyl-5-(2-hydroxypropyl)aminocarbonyl-1,3-dioxan-2-one)]"
+   ],
+   "tgK": {
+    "low": 332.5,
+    "high": 332.5,
+    "median": 332.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCC(COC(=O)c1ccccc1C(*)=O)OC",
+   "names": [
+    "alkyd resin"
+   ],
+   "tgK": {
+    "low": 282.2,
+    "high": 282.2,
+    "median": 282.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)COc1c(F)c(F)c(S(=O)(=O)c2c(F)c(F)c(*)c(F)c2F)c(F)c1F",
+   "names": [
+    "poly(arylene ether)s"
+   ],
+   "tgK": {
+    "low": 351.3,
+    "high": 351.3,
+    "median": 351.3
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCC(O)COc1ccc(C(C)(C)c2ccc(*)cc2)cc1",
+   "names": [
+    "vinyl ester resin"
+   ],
+   "tgK": {
+    "low": 364.2,
+    "high": 364.2,
+    "median": 364.2
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCCCCCCCCC(*)=O",
+   "names": [
+    "Polyhydroxyalkanoate"
+   ],
+   "tgK": {
+    "low": 235,
+    "high": 235,
+    "median": 235
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCCCCCCCCCCCCCCC(*)=O",
+   "names": [
+    "poly(pentadecalactone)"
+   ],
+   "tgK": {
+    "low": 246,
+    "high": 246,
+    "median": 246
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "*OCCOP(*)(=O)OCCOC=C",
+   "names": [
+    "poly(ethylene glycol vinyl ether phosphotriester )"
+   ],
+   "tgK": {
+    "low": 234,
+    "high": 234,
+    "median": 234
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "C[Si]([*])(CCCC#N)O[*]",
+   "names": [
+    "PCN"
+   ],
+   "tgK": {
+    "low": 527.4,
+    "high": 527.4,
+    "median": 527.4
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "C/C(C[*])=C(C[*])\\[H]",
+   "names": [
+    "rubber"
+   ],
+   "tgK": {
+    "low": 225.9,
+    "high": 225.9,
+    "median": 225.9
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "CC(C([*])=O)O[*]",
+   "names": [
+    "PDLA",
+    "PLA",
+    "PLLA",
+    "poly(lactic acid)",
+    "polylactic acid",
+    "polylacticacid"
+   ],
+   "tgK": {
+    "low": 324.6,
+    "high": 332.3,
+    "median": 331.8
+   },
+   "n": 7
+  },
+  {
+   "psmiles": "CC(C)([*])C1=CC=C(OCN(C(C=C4)=CC=C4OC3=CC=C(N5COC(C=CC([*])=C6)=C6C5)C=C3)C2)C2=C1",
+   "names": [
+    "polybenzoxazine"
+   ],
+   "tgK": {
+    "low": 475.5,
+    "high": 475.5,
+    "median": 475.5
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "CC(C)(C1=CC=C(OC([*])=O)C=C1)C2=CC=C(O[*])C=C2",
+   "names": [
+    "PC",
+    "polycarbonate"
+   ],
+   "tgK": {
+    "low": 409.9,
+    "high": 423,
+    "median": 418.7
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "CC(CC([*])=O)O[*]",
+   "names": [
+    "P(3HB)",
+    "PHA",
+    "PHB",
+    "poly(3-hydroxybutyrate)"
+   ],
+   "tgK": {
+    "low": 271.5,
+    "high": 277.2,
+    "median": 275.3
+   },
+   "n": 4
+  },
+  {
+   "psmiles": "COC(C([*])(C[*])C)=O",
+   "names": [
+    "MMA",
+    "PMMA",
+    "poly(methyl methacrylate)",
+    "polymethylmethacrylate"
+   ],
+   "tgK": {
+    "low": 374.8,
+    "high": 382.1,
+    "median": 379.5
+   },
+   "n": 5
+  },
+  {
+   "psmiles": "FC(F)(C(F)([*])F)[*]",
+   "names": [
+    "PTFE",
+    "Polytetrafluoroethylene_(PTFE)",
+    "Teflon",
+    "polytetrafluoroethylene"
+   ],
+   "tgK": {
+    "low": 377.4,
+    "high": 433.7,
+    "median": 384.1
+   },
+   "n": 4
+  },
+  {
+   "psmiles": "N[C@@H]1[C@@H](O)[C@H](O[*])[C@@H](CO)O[C@H]1[*]",
+   "names": [
+    "CS",
+    "chitosan"
+   ],
+   "tgK": {
+    "low": 388.2,
+    "high": 408.8,
+    "median": 398.5
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "O[C@@H]1[C@H](O)[C@H](O[*])[C@@H](CO)O[C@H]1[*]",
+   "names": [
+    "BC",
+    "cellulose",
+    "cotton"
+   ],
+   "tgK": {
+    "low": 299.9,
+    "high": 376.5,
+    "median": 347.3
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "O=C([*])C1=CC=C(C(OCCCO[*])=O)O1",
+   "names": [
+    "PPF"
+   ],
+   "tgK": {
+    "low": 311,
+    "high": 311,
+    "median": 311
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "O=C(O[*])C1=CC(C=CC(C(OCC[*])=O)=C2)=C2C=C1",
+   "names": [
+    "PEN"
+   ],
+   "tgK": {
+    "low": 398,
+    "high": 398,
+    "median": 398
+   },
+   "n": 1
+  },
+  {
+   "psmiles": "O=C1CCCCCN1C([*])C[*]",
+   "names": [
+    "PNVCL",
+    "PVCL"
+   ],
+   "tgK": {
+    "low": 356.4,
+    "high": 393.7,
+    "median": 375.1
+   },
+   "n": 2
+  },
+  {
+   "psmiles": "O=C1N([*])C(C2=C1C=C(C3=O)C(C(N3C4=CC=C(OC5=CC=C([*])C=C5)C=C4)=O)=C2)=O",
+   "names": [
+    "polyimide",
+    "polyimides"
+   ],
+   "tgK": {
+    "low": 545.2,
+    "high": 560.7,
+    "median": 553.9
+   },
+   "n": 3
+  },
+  {
+   "psmiles": "OC1C([*])C(CO)OC(O[*])C1O",
+   "names": [
+    "starch"
+   ],
+   "tgK": {
+    "low": 332.3,
+    "high": 332.3,
+    "median": 332.3
+   },
+   "n": 1
+  }
+ ]
+}

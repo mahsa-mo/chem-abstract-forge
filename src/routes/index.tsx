@@ -1,5 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useEffect, useRef, useState } from "react";
+import {
+  Component,
+  Suspense,
+  lazy,
+  useEffect,
+  useRef,
+  useState,
+  type ComponentType,
+  type ReactNode,
+} from "react";
 import {
   Download,
   ExternalLink,
@@ -28,24 +37,119 @@ import {
   FileCheck,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ImageEditor, type EditorState, type EditorTool } from "@/components/ImageEditor";
+import type { EditorState, EditorTool } from "@/components/ImageEditor";
 import { EditingSuite } from "@/components/EditingSuite";
 import { AppHeader, AccountAndLanguageBar } from "@/components/AppHeader";
-import { ChemicalExplorer } from "@/components/ChemicalExplorer";
-import { StoichiometryLab } from "@/components/StoichiometryLab";
 import { SeoKnowledgeSection } from "@/components/SeoKnowledgeSection";
-import { MolecularDrawer2D } from "@/components/MolecularDrawer2D";
 import { FlaskLogo } from "@/components/FlaskLogo";
 import { TheFeelingSection } from "@/components/DesignSystemShowcase";
 import { MolecularBackground } from "@/components/MolecularBackground";
-import { MolecularWorkspaceViewer3D } from "@/components/MolecularWorkspaceViewer3D";
-import { RecentReactionsDrawer } from "@/components/RecentReactionsDrawer";
 import { ReactionArrow } from "@/components/ReactionArrow";
 import { JournalPresetSelector } from "@/components/JournalPresetSelector";
-import { PublicationExportModal } from "@/components/PublicationExportModal";
-import { ChemicalReactionValidator } from "@/components/ChemicalReactionValidator";
-import { MechanismOverlayModal } from "@/components/MechanismOverlayModal";
-import { JournalPreFlightModal } from "@/components/JournalPreFlightModal";
+
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function lazyWithRetry<T extends ComponentType<any>>(loader: () => Promise<{ default: T }>) {
+  return lazy(async () => {
+    let lastError: unknown;
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        return await loader();
+      } catch (err) {
+        lastError = err;
+        await new Promise((resolve) => setTimeout(resolve, 250 * (attempt + 1)));
+      }
+    }
+    throw lastError;
+  });
+}
+
+class LazySectionBoundary extends Component<
+  { children: ReactNode; onDismiss?: () => void },
+  { hasError: boolean }
+> {
+  override state = { hasError: false };
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  override componentDidCatch(error: unknown) {
+    console.error("Lazy module load failed:", error);
+  }
+
+  override render() {
+    if (this.state.hasError) {
+      return (
+        <div className="rounded-xl border border-border/80 bg-card/95 p-4 text-center shadow-sm my-2">
+          <p className="text-sm font-medium text-foreground">
+            Unable to load this workspace module.
+          </p>
+          <div className="mt-3 flex items-center justify-center gap-2">
+            <Button size="sm" variant="outline" onClick={() => window.location.reload()}>
+              Reload page
+            </Button>
+            {this.props.onDismiss && (
+              <Button
+                size="sm"
+                variant="ghost"
+                onClick={() => {
+                  this.setState({ hasError: false });
+                  this.props.onDismiss?.();
+                }}
+              >
+                Close
+              </Button>
+            )}
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
+const ImageEditor = lazyWithRetry(() =>
+  import("@/components/ImageEditor").then((m) => ({ default: m.ImageEditor })),
+);
+const ChemicalExplorer = lazyWithRetry(() =>
+  import("@/components/ChemicalExplorer").then((m) => ({ default: m.ChemicalExplorer })),
+);
+const StoichiometryLab = lazyWithRetry(() =>
+  import("@/components/StoichiometryLab").then((m) => ({ default: m.StoichiometryLab })),
+);
+const MolecularDrawer2D = lazyWithRetry(() =>
+  import("@/components/MolecularDrawer2D").then((m) => ({ default: m.MolecularDrawer2D })),
+);
+const MolecularWorkspaceViewer3D = lazyWithRetry(() =>
+  import("@/components/MolecularWorkspaceViewer3D").then((m) => ({
+    default: m.MolecularWorkspaceViewer3D,
+  })),
+);
+const RecentReactionsDrawer = lazyWithRetry(() =>
+  import("@/components/RecentReactionsDrawer").then((m) => ({
+    default: m.RecentReactionsDrawer,
+  })),
+);
+const PublicationExportModal = lazyWithRetry(() =>
+  import("@/components/PublicationExportModal").then((m) => ({
+    default: m.PublicationExportModal,
+  })),
+);
+const ChemicalReactionValidator = lazyWithRetry(() =>
+  import("@/components/ChemicalReactionValidator").then((m) => ({
+    default: m.ChemicalReactionValidator,
+  })),
+);
+const MechanismOverlayModal = lazyWithRetry(() =>
+  import("@/components/MechanismOverlayModal").then((m) => ({
+    default: m.MechanismOverlayModal,
+  })),
+);
+const JournalPreFlightModal = lazyWithRetry(() =>
+  import("@/components/JournalPreFlightModal").then((m) => ({
+    default: m.JournalPreFlightModal,
+  })),
+);
 import { JOURNAL_STANDARDS, type JournalId, type ColorSchemeId } from "@/lib/journal-standards";
 import { useI18n } from "@/lib/i18n";
 import { buildHomeJsonLd, buildRouteSeo } from "@/lib/seo";
@@ -570,45 +674,57 @@ function Index() {
         <div className="flex flex-col-reverse md:items-stretch gap-4 sm:gap-5 md:ltr:flex-row-reverse md:rtl:flex-row">
           <div className="flex-1 min-w-0">
             {mainHubView === "explorer" ? (
-              <ChemicalExplorer
-                onSelectReactionText={(txt) => {
-                  setText(txt);
-                  setMainHubView("studio");
-                }}
-                onOpenStudio={() => setMainHubView("studio")}
-              />
+              <LazySectionBoundary onDismiss={() => setMainHubView("studio")}>
+                <Suspense fallback={null}>
+                  <ChemicalExplorer
+                    onSelectReactionText={(txt) => {
+                      setText(txt);
+                      setMainHubView("studio");
+                    }}
+                    onOpenStudio={() => setMainHubView("studio")}
+                  />
+                </Suspense>
+              </LazySectionBoundary>
             ) : mainHubView === "drawer" ? (
-              <MolecularDrawer2D
-                onSendToStudio={(txt) => {
-                  setText(txt);
-                  setMainHubView("studio");
-                  toast.success(
-                    isRtl
-                      ? "ساختار مولکولی و کد SMILES در استودیو بارگذاری شد"
-                      : "Loaded 2D structure and SMILES into Abstract Studio",
-                  );
-                }}
-                onSendImageToEditor={(dataUrl) => {
-                  setImage(dataUrl);
-                  setIsFinal(true);
-                  setMainHubView("studio");
-                  setPreviewTab("editor");
-                  setEditing(true);
-                  toast.success(
-                    isRtl
-                      ? "ساختار مولکولی با وضوح 300 DPI به بوم ادیت منتقل شد"
-                      : "300 DPI chemical structure loaded into Edit Canvas",
-                  );
-                }}
-              />
+              <LazySectionBoundary onDismiss={() => setMainHubView("studio")}>
+                <Suspense fallback={null}>
+                  <MolecularDrawer2D
+                    onSendToStudio={(txt) => {
+                      setText(txt);
+                      setMainHubView("studio");
+                      toast.success(
+                        isRtl
+                          ? "ساختار مولکولی و کد SMILES در استودیو بارگذاری شد"
+                          : "Loaded 2D structure and SMILES into Abstract Studio",
+                      );
+                    }}
+                    onSendImageToEditor={(dataUrl) => {
+                      setImage(dataUrl);
+                      setIsFinal(true);
+                      setMainHubView("studio");
+                      setPreviewTab("editor");
+                      setEditing(true);
+                      toast.success(
+                        isRtl
+                          ? "ساختار مولکولی با وضوح 300 DPI به بوم ادیت منتقل شد"
+                          : "300 DPI chemical structure loaded into Edit Canvas",
+                      );
+                    }}
+                  />
+                </Suspense>
+              </LazySectionBoundary>
             ) : mainHubView === "stoich" ? (
-              <StoichiometryLab
-                onSelectReactionText={(txt) => {
-                  setText(txt);
-                  setMainHubView("studio");
-                }}
-                onOpenStudio={() => setMainHubView("studio")}
-              />
+              <LazySectionBoundary onDismiss={() => setMainHubView("studio")}>
+                <Suspense fallback={null}>
+                  <StoichiometryLab
+                    onSelectReactionText={(txt) => {
+                      setText(txt);
+                      setMainHubView("studio");
+                    }}
+                    onOpenStudio={() => setMainHubView("studio")}
+                  />
+                </Suspense>
+              </LazySectionBoundary>
             ) : (
               <>
                 {/* Main Side-by-Side Scientific Workspace */}
@@ -883,22 +999,31 @@ function Index() {
 
                       {/* Display Viewport */}
                       {previewTab === "editor" || editing ? (
-                        <ImageEditor
-                          src={image || "blank"}
-                          state={editorState}
-                          initialTool={selectedEditorTool}
-                          onStateChange={setEditorState}
-                          onClose={() => {
+                        <LazySectionBoundary
+                          onDismiss={() => {
                             setEditing(false);
                             setPreviewTab("abstract");
                           }}
-                          onSaveAsCurrent={(newImg) => {
-                            setImage(newImg);
-                            setIsFinal(true);
-                            setEditing(false);
-                            setPreviewTab("abstract");
-                          }}
-                        />
+                        >
+                          <Suspense fallback={null}>
+                            <ImageEditor
+                              src={image || "blank"}
+                              state={editorState}
+                              initialTool={selectedEditorTool}
+                              onStateChange={setEditorState}
+                              onClose={() => {
+                                setEditing(false);
+                                setPreviewTab("abstract");
+                              }}
+                              onSaveAsCurrent={(newImg) => {
+                                setImage(newImg);
+                                setIsFinal(true);
+                                setEditing(false);
+                                setPreviewTab("abstract");
+                              }}
+                            />
+                          </Suspense>
+                        </LazySectionBoundary>
                       ) : image ? (
                         <div className="flex flex-col gap-3">
                           <div className="group relative overflow-hidden rounded-xl border border-accent-strong/40 bg-muted/20 shadow-md">
@@ -1049,10 +1174,14 @@ function Index() {
                       ) : previewTab === "3d" ? (
                         <div className="flex flex-col gap-2">
                           {/* Interactive 3D Precursor Viewer */}
-                          <MolecularWorkspaceViewer3D
-                            isGenerating={false}
-                            onProbeElement={setProbedElement}
-                          />
+                          <LazySectionBoundary onDismiss={() => setPreviewTab("abstract")}>
+                            <Suspense fallback={null}>
+                              <MolecularWorkspaceViewer3D
+                                isGenerating={false}
+                                onProbeElement={setProbedElement}
+                              />
+                            </Suspense>
+                          </LazySectionBoundary>
                         </div>
                       ) : (
                         /* Clean, Calm Empty State */
@@ -1157,56 +1286,86 @@ function Index() {
       </main>
 
       {/* Recent Reactions Side Drawer / Expanded Panel */}
-      <RecentReactionsDrawer
-        open={historyOpen}
-        onOpenChange={setHistoryOpen}
-        onSelectReaction={handleSelectReaction}
-        currentReactionId={generationId}
-        userId={user?.id}
-        refreshTrigger={historyRefresh}
-      />
+      {historyOpen && (
+        <LazySectionBoundary onDismiss={() => setHistoryOpen(false)}>
+          <Suspense fallback={null}>
+            <RecentReactionsDrawer
+              open={historyOpen}
+              onOpenChange={setHistoryOpen}
+              onSelectReaction={handleSelectReaction}
+              currentReactionId={generationId}
+              userId={user?.id}
+              refreshTrigger={historyRefresh}
+            />
+          </Suspense>
+        </LazySectionBoundary>
+      )}
 
       {/* 300 DPI Publication Export & Compliance Inspector Modal */}
-      <PublicationExportModal
-        isOpen={exportModalOpen}
-        onClose={() => setExportModalOpen(false)}
-        imageUrl={image ?? ""}
-        sourceText={text}
-        journalId={selectedJournal}
-        onOpenPreflight={() => setPreflightModalOpen(true)}
-      />
+      {exportModalOpen && (
+        <LazySectionBoundary onDismiss={() => setExportModalOpen(false)}>
+          <Suspense fallback={null}>
+            <PublicationExportModal
+              isOpen={exportModalOpen}
+              onClose={() => setExportModalOpen(false)}
+              imageUrl={image ?? ""}
+              sourceText={text}
+              journalId={selectedJournal}
+              onOpenPreflight={() => setPreflightModalOpen(true)}
+            />
+          </Suspense>
+        </LazySectionBoundary>
+      )}
 
       {/* Phase 2: Scientific Reaction & SMILES Validator Modal */}
-      <ChemicalReactionValidator
-        isOpen={validatorModalOpen}
-        onClose={() => setValidatorModalOpen(false)}
-        currentText={text}
-        onApplyEnhancedText={(enhancedText) => {
-          setText(enhancedText);
-        }}
-      />
+      {validatorModalOpen && (
+        <LazySectionBoundary onDismiss={() => setValidatorModalOpen(false)}>
+          <Suspense fallback={null}>
+            <ChemicalReactionValidator
+              isOpen={validatorModalOpen}
+              onClose={() => setValidatorModalOpen(false)}
+              currentText={text}
+              onApplyEnhancedText={(enhancedText) => {
+                setText(enhancedText);
+              }}
+            />
+          </Suspense>
+        </LazySectionBoundary>
+      )}
 
       {/* Phase 3: Vector Mechanism & Annotation Overlay Modal */}
-      <MechanismOverlayModal
-        isOpen={mechanismModalOpen}
-        onClose={() => setMechanismModalOpen(false)}
-        baseImageUrl={image ?? ""}
-        sourceText={text}
-        onSaveMergedImage={(mergedDataUrl) => {
-          setImage(mergedDataUrl);
-          setIsFinal(true);
-        }}
-      />
+      {mechanismModalOpen && (
+        <LazySectionBoundary onDismiss={() => setMechanismModalOpen(false)}>
+          <Suspense fallback={null}>
+            <MechanismOverlayModal
+              isOpen={mechanismModalOpen}
+              onClose={() => setMechanismModalOpen(false)}
+              baseImageUrl={image ?? ""}
+              sourceText={text}
+              onSaveMergedImage={(mergedDataUrl) => {
+                setImage(mergedDataUrl);
+                setIsFinal(true);
+              }}
+            />
+          </Suspense>
+        </LazySectionBoundary>
+      )}
 
       {/* Phase 4: Journal Submission Dossier & Pre-Flight Inspector Modal */}
-      <JournalPreFlightModal
-        isOpen={preflightModalOpen}
-        onClose={() => setPreflightModalOpen(false)}
-        imageUrl={image ?? ""}
-        sourceText={text}
-        journalId={selectedJournal}
-        onOpenMechanism={() => setMechanismModalOpen(true)}
-      />
+      {preflightModalOpen && (
+        <LazySectionBoundary onDismiss={() => setPreflightModalOpen(false)}>
+          <Suspense fallback={null}>
+            <JournalPreFlightModal
+              isOpen={preflightModalOpen}
+              onClose={() => setPreflightModalOpen(false)}
+              imageUrl={image ?? ""}
+              sourceText={text}
+              journalId={selectedJournal}
+              onOpenMechanism={() => setMechanismModalOpen(true)}
+            />
+          </Suspense>
+        </LazySectionBoundary>
+      )}
 
       <Toaster position="bottom-right" richColors />
     </div>

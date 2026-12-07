@@ -5,3 +5,4 @@ export * from "./polymer-properties";
 export * from "./polymer-tg";
 export * from "./polymer-monomer";
 export * from "./polymer-chain";
+export * from "./polymer-draw";

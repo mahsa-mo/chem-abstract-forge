@@ -10,24 +10,6 @@ import { VitePWA } from "vite-plugin-pwa";
 export default defineConfig({
   nitro: {
     preset: "node-server",
-    rolldownConfig: {
-      checks: {
-        moduleLevelDirective: false,
-      },
-      onwarn(warning, warn) {
-        if (
-          warning.code === "MODULE_LEVEL_DIRECTIVE" ||
-          warning.code === "EVAL" ||
-          warning.code === "CIRCULAR_DEPENDENCY" ||
-          warning.code === "THIS_IS_UNDEFINED" ||
-          warning.code === "EMPTY_BUNDLE" ||
-          (typeof warning.message === "string" && warning.message.includes('"use client"'))
-        ) {
-          return;
-        }
-        warn(warning);
-      },
-    },
   },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
@@ -42,12 +24,32 @@ export default defineConfig({
     },
     optimizeDeps: {
       include: [
+        "react",
+        "react-dom",
+        "react-dom/client",
+        "react/jsx-runtime",
+        "react/jsx-dev-runtime",
         "@tanstack/react-query",
+        "@tanstack/react-router",
         "@supabase/supabase-js",
+        "@lovable.dev/cloud-auth-js",
+        "@google/genai",
         "lucide-react",
         "sonner",
         "clsx",
         "tailwind-merge",
+        "class-variance-authority",
+        "eventsource-parser",
+        "openchemlib",
+        "three",
+        "jszip",
+        "@radix-ui/react-avatar",
+        "@radix-ui/react-dialog",
+        "@radix-ui/react-dropdown-menu",
+        "@radix-ui/react-label",
+        "@radix-ui/react-progress",
+        "@radix-ui/react-slot",
+        "@radix-ui/react-tabs",
       ],
     },
     plugins: [
@@ -80,9 +82,7 @@ export default defineConfig({
           globPatterns: ["**/*.{js,css,ico,png,svg,woff,woff2}"],
         },
         devOptions: {
-          enabled: true,
-          type: "module",
-          suppressWarnings: true,
+          enabled: false,
         },
       }),
     ],

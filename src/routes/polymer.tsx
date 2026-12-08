@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { useI18n } from "@/lib/i18n";
 import { buildRouteSeo } from "@/lib/seo";
 import { POLYMERS, analyzeRepeatUnit, drawRepeatUnit } from "@/lib/polymer";
+import { findPolymersByName } from "@/lib/polymer/polymer-name";
 
 export const Route = createFileRoute("/polymer")({
   head: () =>
@@ -26,6 +27,8 @@ function PolymerPage() {
   const { l, dir } = useI18n();
   const [unit, setUnit] = useState("*CC(c1ccccc1)*");
   const [sub, setSub] = useState("n");
+  const [name, setName] = useState("");
+  const found = useMemo(() => findPolymersByName(name), [name]);
 
   const drawing = useMemo(
     () => drawRepeatUnit(unit, { subscript: sub.trim() || "n" }),
@@ -40,6 +43,43 @@ function PolymerPage() {
         <h1 className="text-2xl font-bold">
           {l("رسم واحد تکرارشونده‌ی پلیمر", "Polymer repeat unit")}
         </h1>
+
+        <div className="space-y-2">
+          <Label htmlFor="polymer-name">
+            {l("نام پلیمر یا مونومر", "Polymer or monomer name")}
+          </Label>
+          <Input
+            id="polymer-name"
+            dir="ltr"
+            value={name}
+            onChange={(e) => setName(e.target.value)}
+            placeholder="polystyrene, PVC, vinyl chloride"
+          />
+          {name.trim() !== "" && (
+            <div className="flex flex-wrap gap-2 pt-1">
+              {found.length === 0 ? (
+                <p className="text-sm text-muted-foreground">
+                  {l("در فهرست پلیمرهای مرجع پیدا نشد", "Not found in the reference polymers")}
+                </p>
+              ) : (
+                found.map((p) => (
+                  <Button
+                    key={p.id}
+                    type="button"
+                    size="sm"
+                    variant="secondary"
+                    onClick={() => {
+                      setUnit(p.repeatUnit);
+                      setName("");
+                    }}
+                  >
+                    {p.name}
+                  </Button>
+                ))
+              )}
+            </div>
+          )}
+        </div>
 
         <div className="space-y-2">
           <Label htmlFor="polymer-smiles">

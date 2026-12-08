@@ -6,6 +6,170 @@ import React from "react";
  * and authentic IUPAC / laboratory geometry.
  */
 
+export function IconPolymerUnit({ className = "size-7" }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 40 40"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-hidden="true"
+    >
+      <defs>
+        <linearGradient
+          id="poly-card-bg"
+          x1="7.5"
+          y1="7.5"
+          x2="29.5"
+          y2="31.5"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop offset="0%" stopColor="#06B6D4" stopOpacity="0.16" />
+          <stop offset="50%" stopColor="#4F46E5" stopOpacity="0.12" />
+          <stop offset="100%" stopColor="#EC4899" stopOpacity="0.18" />
+        </linearGradient>
+        <linearGradient
+          id="poly-bracket-stroke"
+          x1="7.5"
+          y1="7.5"
+          x2="29.5"
+          y2="31.5"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop offset="0%" stopColor="#06B6D4" />
+          <stop offset="52%" stopColor="#4F46E5" />
+          <stop offset="100%" stopColor="#EC4899" />
+        </linearGradient>
+        <linearGradient
+          id="poly-chain-grad"
+          x1="3.5"
+          y1="24"
+          x2="35.5"
+          y2="24"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop offset="0%" stopColor="#06B6D4" />
+          <stop offset="50%" stopColor="#3B82F6" />
+          <stop offset="100%" stopColor="#EC4899" />
+        </linearGradient>
+        <linearGradient
+          id="poly-ring-fill"
+          x1="14"
+          y1="8.5"
+          x2="22"
+          y2="17"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop offset="0%" stopColor="#FB7185" stopOpacity="0.4" />
+          <stop offset="100%" stopColor="#EC4899" stopOpacity="0.16" />
+        </linearGradient>
+        <radialGradient id="poly-sphere-cobalt" cx="32%" cy="28%" r="70%">
+          <stop offset="0%" stopColor="#93C5FD" />
+          <stop offset="48%" stopColor="#2563EB" />
+          <stop offset="100%" stopColor="#1E1B4B" />
+        </radialGradient>
+        <radialGradient id="poly-sphere-cyan" cx="32%" cy="28%" r="70%">
+          <stop offset="0%" stopColor="#A5F3FC" />
+          <stop offset="50%" stopColor="#06B6D4" />
+          <stop offset="100%" stopColor="#164E63" />
+        </radialGradient>
+        <radialGradient id="poly-sphere-rose" cx="32%" cy="28%" r="70%">
+          <stop offset="0%" stopColor="#FBCFE8" />
+          <stop offset="48%" stopColor="#EC4899" />
+          <stop offset="100%" stopColor="#831843" />
+        </radialGradient>
+        <linearGradient
+          id="poly-sub-amber"
+          x1="31"
+          y1="28"
+          x2="38"
+          y2="36"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop offset="0%" stopColor="#F59E0B" />
+          <stop offset="100%" stopColor="#C2410C" />
+        </linearGradient>
+      </defs>
+
+      {/* Clean Luminous Repeat-Unit Cell Backing */}
+      <rect x="8" y="8" width="21" height="23" rx="3.5" fill="url(#poly-card-bg)" />
+
+      {/* Polymer Continuation Backbone Crossing Both Brackets */}
+      <path
+        d="M3.5 25L14.2 22.5L23 25.5L35 22.2"
+        stroke="url(#poly-chain-grad)"
+        strokeWidth="2.15"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* Pendant Bond & Spacious Upright Aromatic Phenyl Ring */}
+      <line
+        x1="14.2"
+        y1="22.5"
+        x2="17.8"
+        y2="17"
+        stroke="#F43F5E"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+      />
+      <polygon
+        points="17.8,8.6 21.4,10.7 21.4,14.9 17.8,17 14.2,14.9 14.2,10.7"
+        fill="url(#poly-ring-fill)"
+        stroke="#F43F5E"
+        strokeWidth="1.6"
+        strokeLinejoin="round"
+      />
+      <circle cx="17.8" cy="12.8" r="1.95" stroke="#FB7185" strokeWidth="1.15" />
+
+      {/* Crisp Jewel-Gradient Square Brackets */}
+      <path
+        d="M11.2 7.5H7.5V31.5H11.2"
+        stroke="url(#poly-bracket-stroke)"
+        strokeWidth="2.1"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M25.8 7.5H29.5V31.5H25.8"
+        stroke="url(#poly-bracket-stroke)"
+        strokeWidth="2.1"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+
+      {/* 3D CPK Shaded Backbone & Attachment Spheres */}
+      <circle cx="14.2" cy="22.5" r="2.25" fill="url(#poly-sphere-cobalt)" />
+      <circle cx="23" cy="25.5" r="2.25" fill="url(#poly-sphere-cobalt)" />
+      <circle cx="3.5" cy="25" r="1.8" fill="url(#poly-sphere-cyan)" />
+      <circle cx="35" cy="22.2" r="1.8" fill="url(#poly-sphere-rose)" />
+
+      {/* Crisp Amber Subscript "n" Placed Cleanly Outside Bottom-Right Bracket */}
+      <circle
+        cx="34.4"
+        cy="32.2"
+        r="4.3"
+        fill="#FFFBEB"
+        fillOpacity="0.96"
+        stroke="#F59E0B"
+        strokeWidth="1.25"
+      />
+      <text
+        x="34.4"
+        y="34.8"
+        textAnchor="middle"
+        fill="url(#poly-sub-amber)"
+        fontSize="8.2"
+        fontFamily="serif"
+        fontStyle="italic"
+        fontWeight="900"
+      >
+        n
+      </text>
+    </svg>
+  );
+}
+
 export function IconAbstractStudio({ className = "size-7" }: { className?: string }) {
   return (
     <svg

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Languages, LogOut, Mail, Sparkles } from "lucide-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import {
@@ -16,6 +16,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { FlaskLogo } from "@/components/FlaskLogo";
 import { PWAInstallButton } from "@/components/PWAInstallButton";
 import {
+  IconPolymerUnit,
   IconAbstractStudio,
   IconStructureDrawer,
   IconChemicalDatabase,
@@ -274,7 +275,7 @@ export function AccountAndLanguageBar({ onOpenHistory }: { onOpenHistory?: () =>
                       </Avatar>
                       <span className="absolute -top-1 -end-1 size-2.5 rounded-full bg-[#10B981] ring-2 ring-card" />
                     </div>
-                    <span className="mt-1.5 text-[10px] font-bold text-foreground truncate max-w-full leading-tight">
+                    <span className="mt-1.5 text-[10px] font-bold text-foreground text-center leading-tight">
                       {isRtl ? "حساب من" : "Account"}
                     </span>
                   </button>
@@ -464,6 +465,18 @@ export function AppHeader({
 }) {
   const { t, locale } = useI18n();
   const isRtl = locale === "fa";
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const isPolymerActive = pathname === "/polymer";
+  const showWorkspaceNav = Boolean(onSelectView) || isPolymerActive;
+
+  const polymerOption = {
+    id: "polymer" as const,
+    label: t("nav.polymer"),
+    Icon: IconPolymerUnit,
+    accent: "#7C3AED",
+    medallionBg: "from-[#06B6D4]/22 via-[#6366F1]/16 to-[#EC4899]/22",
+    activeBorder: "border-[#7C3AED]/55",
+  };
 
   const navModules = [
     {
@@ -506,21 +519,21 @@ export function AppHeader({
 
   return (
     <header className="sticky top-0 z-40 bg-card/95 backdrop-blur-xl border-b border-border/80 text-foreground shadow-xs">
-      <div className="mx-auto max-w-[1320px] px-3 py-2.5 sm:px-6">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-5">
+      <div className="mx-auto max-w-[1360px] px-3 py-2.5 sm:px-5 lg:px-6">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 md:gap-3.5 lg:gap-5">
           {/* Brand Identity Station */}
-          <div className="flex items-center justify-between md:justify-start gap-3.5 shrink-0">
+          <div className="flex items-center justify-between md:justify-start gap-3 shrink-0">
             <Link
               to="/"
               onClick={() => onSelectView?.("studio")}
-              className="group flex items-center gap-3 rounded-2xl border border-border/70 bg-secondary/40 hover:bg-secondary/70 px-3.5 py-2 transition-all shadow-2xs"
+              className="group flex items-center gap-2.5 lg:gap-3 rounded-2xl border border-border/70 bg-secondary/40 hover:bg-secondary/70 px-3 py-2 lg:px-3.5 transition-all shadow-2xs"
             >
               <FlaskLogo className="size-10 sm:size-11" />
               <div className="flex flex-col">
                 <span className="font-display text-sm sm:text-base font-extrabold tracking-tight text-foreground group-hover:text-[#06B6D4] transition-colors leading-none">
                   {t("app.name")}
                 </span>
-                <span className="mt-1 inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold uppercase tracking-wider text-muted-foreground">
+                <span className="mt-1 inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold uppercase tracking-wider text-muted-foreground whitespace-nowrap">
                   <span className="size-1.5 rounded-full bg-[#06B6D4]" />
                   {t("nav.workbench")}
                 </span>
@@ -528,18 +541,18 @@ export function AppHeader({
             </Link>
 
             {/* In-App PWA Installation Prompt Button */}
-            <div className="hidden sm:block">
+            <div className="hidden xl:block">
               <PWAInstallButton />
             </div>
 
-            {/* Mobile History Quick Button when on small screens */}
+            {/* Mobile History Quick Button when below md */}
             {onSelectView && onOpenHistory && (
               <button
                 type="button"
                 onClick={onOpenHistory}
                 className="md:hidden relative flex items-center gap-2 rounded-xl border border-border/80 bg-secondary/50 px-3 py-2 text-xs font-semibold text-foreground"
               >
-                <IconReactionArchive className="size-6" />
+                <IconReactionArchive className="size-6 shrink-0" />
                 <span>{t("history.title")}</span>
                 {historyCount > 0 && (
                   <span className="min-w-[18px] h-4 rounded-full bg-[#06B6D4] px-1 text-[10px] font-mono font-bold text-white flex items-center justify-center">
@@ -550,8 +563,8 @@ export function AppHeader({
             )}
           </div>
 
-          {/* Vertical Structural Divider on Desktop */}
-          {onSelectView && (
+          {/* Vertical Structural Divider on Tablet & Desktop */}
+          {showWorkspaceNav && (
             <div
               className="hidden md:block h-11 w-px bg-gradient-to-b from-transparent via-border to-transparent shrink-0"
               aria-hidden="true"
@@ -559,28 +572,57 @@ export function AppHeader({
           )}
 
           {/* Balanced Full-Span Scientific Navigation Dock */}
-          {onSelectView ? (
+          {showWorkspaceNav ? (
             <nav
               aria-label={isRtl ? "بخش‌های اصلی آزمایشگاه" : "Main Chemistry Workspaces"}
-              className={`flex-1 grid ${
-                onOpenHistory ? "grid-cols-4 md:grid-cols-5" : "grid-cols-4"
-              } gap-1.5 sm:gap-2.5`}
+              className="flex-1 min-w-0 grid grid-cols-3 sm:grid-cols-5 md:flex md:items-stretch gap-2 lg:gap-2.5"
             >
+              {/* 1st Option: Polymer Repeat-Unit Drawer */}
+              <Link
+                to="/polymer"
+                className={`group relative flex md:flex-auto min-w-0 flex-col items-center justify-center rounded-2xl px-2 py-2 sm:px-2.5 lg:px-3 transition-all duration-200 cursor-pointer border ${
+                  isPolymerActive
+                    ? `bg-secondary/95 text-foreground shadow-xs ${polymerOption.activeBorder}`
+                    : "bg-secondary/25 hover:bg-secondary/65 text-muted-foreground hover:text-foreground border-border/50 hover:border-border"
+                }`}
+              >
+                <div
+                  className={`relative flex size-10 sm:size-11 items-center justify-center rounded-xl bg-gradient-to-br ${polymerOption.medallionBg} border transition-all duration-200 group-hover:-translate-y-0.5 group-hover:scale-105 ${
+                    isPolymerActive
+                      ? "border-white/25 shadow-xs scale-105"
+                      : "border-border/60 opacity-90 group-hover:opacity-100"
+                  }`}
+                >
+                  <polymerOption.Icon className="size-7 sm:size-8 drop-shadow-2xs" />
+                </div>
+                <span
+                  className={`mt-1.5 text-[11px] sm:text-xs leading-snug ${isRtl ? "" : "tracking-tight"} text-center whitespace-normal lg:whitespace-nowrap ${
+                    isPolymerActive
+                      ? "font-bold text-foreground"
+                      : "font-semibold text-muted-foreground group-hover:text-foreground"
+                  }`}
+                >
+                  {polymerOption.label}
+                </span>
+                {isPolymerActive && (
+                  <span
+                    className="absolute bottom-0 inset-x-5 h-[2.5px] rounded-full"
+                    style={{ backgroundColor: polymerOption.accent }}
+                  />
+                )}
+              </Link>
+
               {navModules.map((item) => {
-                const isActive = activeView === item.id;
+                const isActive = !isPolymerActive && activeView === item.id;
                 const IconComponent = item.Icon;
-                return (
-                  <button
-                    key={item.id}
-                    type="button"
-                    onClick={() => onSelectView(item.id)}
-                    className={`group relative flex flex-col items-center justify-center rounded-2xl px-2 py-2 sm:px-3 sm:py-2 transition-all duration-200 cursor-pointer border ${
-                      isActive
-                        ? `bg-secondary/95 text-foreground shadow-xs ${item.activeBorder}`
-                        : "bg-secondary/25 hover:bg-secondary/65 text-muted-foreground hover:text-foreground border-border/50 hover:border-border"
-                    }`}
-                  >
-                    {/* Framed Scientific Icon Medallion (Larger Icon on Top) */}
+                const cardClass = `group relative flex md:flex-auto min-w-0 flex-col items-center justify-center rounded-2xl px-2 py-2 sm:px-2.5 lg:px-3 transition-all duration-200 cursor-pointer border ${
+                  isActive
+                    ? `bg-secondary/95 text-foreground shadow-xs ${item.activeBorder}`
+                    : "bg-secondary/25 hover:bg-secondary/65 text-muted-foreground hover:text-foreground border-border/50 hover:border-border"
+                }`;
+                const cardBody = (
+                  <>
+                    {/* Framed Scientific Icon Medallion */}
                     <div
                       className={`relative flex size-10 sm:size-11 items-center justify-center rounded-xl bg-gradient-to-br ${item.medallionBg} border transition-all duration-200 group-hover:-translate-y-0.5 group-hover:scale-105 ${
                         isActive
@@ -591,9 +633,9 @@ export function AppHeader({
                       <IconComponent className="size-7 sm:size-8 drop-shadow-2xs" />
                     </div>
 
-                    {/* Smaller Crisp Label Underneath */}
+                    {/* Full Crisp Label Underneath */}
                     <span
-                      className={`mt-1.5 text-[10px] sm:text-xs leading-tight tracking-tight text-center line-clamp-1 ${
+                      className={`mt-1.5 text-[11px] sm:text-xs leading-snug ${isRtl ? "" : "tracking-tight"} text-center whitespace-normal lg:whitespace-nowrap ${
                         isActive
                           ? "font-bold text-foreground"
                           : "font-semibold text-muted-foreground group-hover:text-foreground"
@@ -609,16 +651,31 @@ export function AppHeader({
                         style={{ backgroundColor: item.accent }}
                       />
                     )}
+                  </>
+                );
+
+                return onSelectView ? (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => onSelectView(item.id)}
+                    className={cardClass}
+                  >
+                    {cardBody}
                   </button>
+                ) : (
+                  <Link key={item.id} to="/" search={{ view: item.id }} className={cardClass}>
+                    {cardBody}
+                  </Link>
                 );
               })}
 
-              {/* 5th Station: Saved Abstracts Archive (Desktop Grid Item) */}
+              {/* Saved Abstracts Archive (Tablet & Desktop Nav Item) */}
               {onOpenHistory && (
                 <button
                   type="button"
                   onClick={onOpenHistory}
-                  className="hidden md:flex group relative flex-col items-center justify-center rounded-2xl px-2 py-2 sm:px-3 sm:py-2 bg-secondary/25 hover:bg-secondary/65 text-muted-foreground hover:text-foreground border border-border/50 hover:border-border transition-all duration-200 cursor-pointer"
+                  className="hidden md:flex md:flex-auto min-w-0 group relative flex-col items-center justify-center rounded-2xl px-2 py-2 sm:px-2.5 lg:px-3 bg-secondary/25 hover:bg-secondary/65 text-muted-foreground hover:text-foreground border border-border/50 hover:border-border transition-all duration-200 cursor-pointer"
                 >
                   <div className="relative flex size-10 sm:size-11 items-center justify-center rounded-xl bg-gradient-to-br from-[#F59E0B]/20 via-[#06B6D4]/10 to-[#EA580C]/15 border border-border/60 transition-all duration-200 group-hover:-translate-y-0.5 group-hover:scale-105">
                     <IconReactionArchive className="size-7 sm:size-8 drop-shadow-2xs" />
@@ -628,7 +685,9 @@ export function AppHeader({
                       </span>
                     )}
                   </div>
-                  <span className="mt-1.5 text-[10px] sm:text-xs leading-tight font-semibold text-muted-foreground group-hover:text-foreground text-center line-clamp-1">
+                  <span
+                    className={`mt-1.5 text-[11px] sm:text-xs leading-snug ${isRtl ? "" : "tracking-tight"} font-semibold text-muted-foreground group-hover:text-foreground text-center whitespace-normal lg:whitespace-nowrap`}
+                  >
                     {t("history.title")}
                   </span>
                 </button>

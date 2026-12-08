@@ -214,6 +214,15 @@ const CPK_ELEMENTS = [
 ];
 
 export const Route = createFileRoute("/")({
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { view?: "studio" | "explorer" | "drawer" | "stoich" } => {
+    const view = search["view"];
+    if (view === "studio" || view === "explorer" || view === "drawer" || view === "stoich") {
+      return { view };
+    }
+    return {};
+  },
   head: () => ({
     ...buildRouteSeo({
       title: "ChemStudio — Scientific Vector Workbench & Reaction Studio",
@@ -291,6 +300,7 @@ async function saveAbstract(userId: string, dataUrl: string, text: string) {
 }
 
 function Index() {
+  const { view: initialView } = Route.useSearch();
   const { t, dir, locale } = useI18n();
   const isRtl = locale === "fa" || dir === "rtl";
   const { user, sessionError, retrySession, ensureSession } = useAuth();
@@ -312,8 +322,11 @@ function Index() {
     "abstract",
   );
   const [mainHubView, setMainHubView] = useState<"studio" | "explorer" | "drawer" | "stoich">(
-    "studio",
+    initialView ?? "studio",
   );
+  useEffect(() => {
+    if (initialView) setMainHubView(initialView);
+  }, [initialView]);
   const [probedElement, setProbedElement] = useState<string | null>(null);
   const [historyOpen, setHistoryOpen] = useState(false);
   const [historyRefresh, setHistoryRefresh] = useState(0);

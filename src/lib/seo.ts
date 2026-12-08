@@ -15,7 +15,7 @@ export function getSiteOrigin(): string {
 export interface RouteSeoInput {
   title: string;
   description: string;
-  path: "/" | "/pricing" | "/auth" | "/admin";
+  path: "/" | "/pricing" | "/auth" | "/admin" | "/polymer";
   ogTitle?: string;
   ogDescription?: string;
   noindex?: boolean;

@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AuthRouteImport } from './routes/auth'
+import { Route as PolymerRouteImport } from './routes/polymer'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as ApiChemicalLookupRouteImport } from './routes/api/chemical-lookup'
 import { Route as ApiGenerateAbstractRouteImport } from './routes/api/generate-abstract'
@@ -21,9 +23,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const AuthRoute = AuthRouteImport.update({
   id: '/auth',
   path: '/auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PolymerRoute = PolymerRouteImport.update({
+  id: '/polymer',
+  path: '/polymer',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PricingRoute = PricingRouteImport.update({
@@ -49,7 +61,9 @@ const ApiReactionValidateRoute = ApiReactionValidateRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
   '/auth': typeof AuthRoute
+  '/polymer': typeof PolymerRoute
   '/pricing': typeof PricingRoute
   '/api/chemical-lookup': typeof ApiChemicalLookupRoute
   '/api/generate-abstract': typeof ApiGenerateAbstractRoute
@@ -57,7 +71,9 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
   '/auth': typeof AuthRoute
+  '/polymer': typeof PolymerRoute
   '/pricing': typeof PricingRoute
   '/api/chemical-lookup': typeof ApiChemicalLookupRoute
   '/api/generate-abstract': typeof ApiGenerateAbstractRoute
@@ -66,7 +82,9 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
   '/auth': typeof AuthRoute
+  '/polymer': typeof PolymerRoute
   '/pricing': typeof PricingRoute
   '/api/chemical-lookup': typeof ApiChemicalLookupRoute
   '/api/generate-abstract': typeof ApiGenerateAbstractRoute
@@ -76,7 +94,9 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/admin'
     | '/auth'
+    | '/polymer'
     | '/pricing'
     | '/api/chemical-lookup'
     | '/api/generate-abstract'
@@ -84,7 +104,9 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/admin'
     | '/auth'
+    | '/polymer'
     | '/pricing'
     | '/api/chemical-lookup'
     | '/api/generate-abstract'
@@ -92,7 +114,9 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/admin'
     | '/auth'
+    | '/polymer'
     | '/pricing'
     | '/api/chemical-lookup'
     | '/api/generate-abstract'
@@ -101,7 +125,9 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
   AuthRoute: typeof AuthRoute
+  PolymerRoute: typeof PolymerRoute
   PricingRoute: typeof PricingRoute
   ApiChemicalLookupRoute: typeof ApiChemicalLookupRoute
   ApiGenerateAbstractRoute: typeof ApiGenerateAbstractRoute
@@ -117,11 +143,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/auth': {
       id: '/auth'
       path: '/auth'
       fullPath: '/auth'
       preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/polymer': {
+      id: '/polymer'
+      path: '/polymer'
+      fullPath: '/polymer'
+      preLoaderRoute: typeof PolymerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pricing': {
@@ -157,7 +197,9 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
   AuthRoute: AuthRoute,
+  PolymerRoute: PolymerRoute,
   PricingRoute: PricingRoute,
   ApiChemicalLookupRoute: ApiChemicalLookupRoute,
   ApiGenerateAbstractRoute: ApiGenerateAbstractRoute,
